@@ -5,29 +5,42 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 219ms 0.8M TG2015ms 4Mohsen-d273dcb779'
-    server: 187.52.45.236
+  - name: 'NF001 香港 38ms 0.1M TG3175ms 4Nika-02454151cc'
+    server: 103.238.227.211
+    port: 21003
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: '52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a'
+    tls: true
+    servername: www.cloudflare.com
+    reality-opts:
+      public-key: 'EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo'
+      short-id: eb9539689690d35c
+    client-fingerprint: chrome
+  - name: 'NF002 荷兰 209ms 0.8M TG2772ms 4Jadi-3b5e1f2f4e'
+    server: netherlands.vpnserverhub.com
     port: 443
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: '4a047ad6-e36c-4053-a5d5-1958d39d4089'
+    uuid: 'b4ce0b7d-6e59-4f35-83b3-d921486e42c3'
     tls: true
-    servername: povar.tallreed.com
-    network: grpc
+    servername: yahoo.com
     reality-opts:
-      public-key: 'FjY0N4j06c6zkK2Rrk3fIs3L5W48CwsYaSoiGnts-jI'
+      public-key: 'y8-hfUvs9-MScp_tjMFi5LKuULGmnodHbI5Q_sTk_A0'
       short-id: ''
     client-fingerprint: chrome
-  - name: 'NF002 IT 294ms 0.7M TG2311ms 未知 SS-01 | free-node'
-    server: 202.50.253.72
+    flow: 'xtls-rprx-vision'
+  - name: NF003 IT 257ms 0.9M TG2829ms 意大利 (4)
+    server: 202.50.253.90
     port: 19999
     udp: true
     skip-cert-verify: false
     type: ss
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: 'NF003 俄罗斯 200ms 0.3M TG2896ms 4Sarina-929e2e1834'
+  - name: 'NF004 俄罗斯 216ms 0.7M TG2375ms 4Nika-22957defc9'
     server: 194.87.242.41
     port: 443
     udp: true
@@ -41,7 +54,54 @@ proxies:
       short-id: b0f839d2a5c7e146
     client-fingerprint: firefox
     flow: 'xtls-rprx-vision'
-  - name: NF004 阿联酋 222ms 0.1M TG4693ms 🇦🇪_阿拉伯联合酋长国 (3)
+  - name: 'NF005 法国 213ms 0.5M TG2427ms 4Mohsen-cb4ec1adda'
+    server: fr3.umarketvpn.pro
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: '5ed9f5c9-1d49-4205-a8c5-edb59edbf005'
+    tls: true
+    servername: fr3.umarketvpn.pro
+    reality-opts:
+      public-key: vsih_MV2EqBkRu_bb0Fvdrdp_1jXGbIbDUqSZeikeC4
+      short-id: fee3f9515dab6de9
+    client-fingerprint: chrome
+    flow: 'xtls-rprx-vision'
+  - name: 'NF006 德国 199ms 0.3M TG2028ms 4Kian-1d7958c0b3'
+    server: de2.hys.braidx.tech
+    port: 2443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: 'eace6069-a907-499e-baae-6609074472f8'
+    tls: true
+    servername: de2.hys.braidx.tech
+    reality-opts:
+      public-key: 'gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s'
+      short-id: abcded1950c35dcc
+    client-fingerprint: chrome
+    flow: 'xtls-rprx-vision'
+  - name: 'NF007 澳洲 240ms 0.5M TG5103ms 🇦🇺AU_1|3.8MB/s'
+    server: 15.135.210.138
+    port: 8080
+    udp: true
+    skip-cert-verify: false
+    type: vmess
+    uuid: '7afb37ac-f83f-40f6-bd78-b22ec23b1b88'
+    alterId: 0
+    cipher: auto
+  - name: NF008 哈萨克 258ms 0.1M TG3153ms 俄罗斯 (23)
+    server: one.alpheratzz.org
+    port: 8443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    tls: true
+    servername: 'usr-6b09ce88-api-v3.alcors.net'
+    flow: 'xtls-rprx-vision'
+  - name: NF009 EE 261ms 0.1M TG7366ms 阿拉伯联合酋长国
     server: 31.58.212.76
     port: 8443
     udp: true
@@ -53,169 +113,79 @@ proxies:
     reality-opts:
       public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
       short-id: 8c5d1aac44870976
-    client-fingerprint: chrome
-    flow: 'xtls-rprx-vision'
-  - name: 'NF005 UK 253ms 0.1M TG3091ms 4Nika-59d70d05b6'
-    server: 196.240.4.19
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: 'ef99acd0-1bef-4d4a-a79d-d0431a3e32f6'
-    tls: true
-    servername: ef99acd0.ferrin.uk
-    network: xhttp
-  - name: 'NF006 伊朗 251ms 0.1M TG7251ms 4Sarina-8cc83064c3'
-    server: elsa.netvia.ir
-    port: 2053
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: 'a3174fd7-cc06-4134-80ee-ebd585ca4739'
-    tls: true
-    servername: neo.netvia.ir
-    network: xhttp
-  - name: 'NF007 马来西亚 269ms 0.1M TG6457ms 🆔ar14n24b 🔒 VL-TCP- '
-    server: 82.202.139.118
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: 'bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc'
-    tls: true
-    servername: fi2.stich.my
-    reality-opts:
-      public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-      short-id: 305321c34191f1f3
     client-fingerprint: firefox
     flow: 'xtls-rprx-vision'
-  - name: 'NF008 215ms 0.3M TG4082ms 4FreeIran-02cb4a3652'
-    server: nl1.starisix2026.top
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '51e02821-cf0f-48d2-800f-0b6fb0bca99b'
-    tls: true
-    servername: nl1.starisix2026.top
-    reality-opts:
-      public-key: osmv_68hih_V_A_ptwQj_TVmdj8ayt_chDCZdj1DrS4
-      short-id: f1a5e1d9
-    client-fingerprint: firefox
-    flow: 'xtls-rprx-vision'
-  - name: 'NF009 IT 281ms 0.5M TG1457ms 未知 SS-12 | free-node'
-    server: 202.50.253.99
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF010 俄罗斯 206ms 0.1M TG2029ms 🇷🇺_俄罗斯 (4)
-    server: 178.248.236.229
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: 'a71d6c6d-c95e-4ec1-a892-22e21733bf09'
-    tls: true
-    servername: 144.hexdey.com
-    reality-opts:
-      public-key: '_3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0'
-      short-id: d05a120d3506d2cc
-    client-fingerprint: edge
-    flow: 'xtls-rprx-vision'
-  - name: 'NF011 209ms 0.3M TG4255ms 4Mohsen-22f67fe194'
-    server: 181.214.99.35
-    port: 6789
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '4748fc40-2026-4d6a-a64d-5dba4f7f6ef8'
-    tls: true
-    servername: orvexe.app
-    reality-opts:
-      public-key: '45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw'
-      short-id: ''
-    client-fingerprint: firefox
-    flow: 'xtls-rprx-vision'
-  - name: 'NF012 IT 255ms 0.7M TG6721ms DE SS-39 | free-node'
-    server: 202.50.253.18
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: 'NF013 俄罗斯 256ms 0.3M TG3224ms 4Kian-08ff411ea1'
-    server: 193.124.94.153
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '89f55644-6d2c-4e65-8cab-ff72f2d78746'
-    tls: true
-    servername: 'promo-digital.wb.ru'
-    reality-opts:
-      public-key: lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils
-      short-id: 4e9b7a1c5f3d2e68
-    client-fingerprint: chrome
-    flow: 'xtls-rprx-vision'
-  - name: 'NF014 244ms 0.2M TG1741ms 4FreeIran-b48f3a1e46'
-    server: one.alpheratzz.org
+  - name: 'NF010 荷兰 235ms 0.1M TG3908ms 🇳🇱[www.v2nodes.com] '
+    server: nl.alpheratzz.org
     port: 8443
     udp: true
     skip-cert-verify: false
     type: vless
     uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
     tls: true
-    servername: 'usr-6b09ce88-api-v3.alcors.net'
+    servername: 'api-v1-6b09ce88.vmagnum.win'
     flow: 'xtls-rprx-vision'
-  - name: 'NF015 IT 260ms 0.5M TG2709ms 未知 SS-11 | free-node'
-    server: 202.50.253.90
+  - name: NF011 IT 285ms 0.8M TG2248ms 意大利 (10)
+    server: 202.50.253.27
     port: 19999
     udp: true
     skip-cert-verify: false
     type: ss
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: 'NF016 219ms 0.1M TG3004ms 4Kian-5af4baf048'
-    server: 31.58.234.250
+  - name: 'NF012 德国 220ms 0.2M TG1222ms 4Nika-ec16eb6fba'
+    server: 153.56.231.163
     port: 443
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: '51e02821-cf0f-48d2-800f-0b6fb0bca99b'
+    uuid: 'e894c08a-fecc-46f5-bf03-c95d0274c79d'
     tls: true
-    servername: nl1.starisix2026.top
+    servername: 6bf329t.nl22.h1clayd.shop
     reality-opts:
-      public-key: osmv_68hih_V_A_ptwQj_TVmdj8ayt_chDCZdj1DrS4
-      short-id: f1a5e1d9
+      public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+      short-id: 92aee92130b46fe2
     client-fingerprint: firefox
     flow: 'xtls-rprx-vision'
-  - name: 'NF017 233ms 0.1M TG4637ms 🆔ar14n24b 🔒 VL-TCP- '
-    server: 87.58.203.4
-    port: 8443
+  - name: NF013 荷兰 268ms 0.1M TG5845ms 荷兰 (26)
+    server: data4.inboxlv.app
+    port: 443
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: '91c1a221-05b2-4dd5-b5ab-d9793f8a7a6b'
+    uuid: 'e3b4183a-a631-4afa-ba34-e092ed662b6c'
     tls: true
-    servername: nl8.zelviroi.org
+    servername: data4.inboxlv.app
     reality-opts:
-      public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
-      short-id: 7da3ba09a037e956
+      public-key: '12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM'
+      short-id: ''
     client-fingerprint: firefox
     flow: 'xtls-rprx-vision'
+  - name: NF014 IT 275ms 0.8M TG2221ms 意大利 (2)
+    server: 202.50.253.54
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: NF015 IT 256ms 0.8M TG3328ms 意大利
+    server: 202.50.253.63
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 219ms 0.8M TG2015ms 4Mohsen-d273dcb779', 'NF002 IT 294ms 0.7M TG2311ms 未知 SS-01 | free-node', 'NF003 俄罗斯 200ms 0.3M TG2896ms 4Sarina-929e2e1834', NF004 阿联酋 222ms 0.1M TG4693ms 🇦🇪_阿拉伯联合酋长国 (3), 'NF005 UK 253ms 0.1M TG3091ms 4Nika-59d70d05b6', 'NF006 伊朗 251ms 0.1M TG7251ms 4Sarina-8cc83064c3', 'NF007 马来西亚 269ms 0.1M TG6457ms 🆔ar14n24b 🔒 VL-TCP- ', 'NF008 215ms 0.3M TG4082ms 4FreeIran-02cb4a3652', 'NF009 IT 281ms 0.5M TG1457ms 未知 SS-12 | free-node', NF010 俄罗斯 206ms 0.1M TG2029ms 🇷🇺_俄罗斯 (4), 'NF011 209ms 0.3M TG4255ms 4Mohsen-22f67fe194', 'NF012 IT 255ms 0.7M TG6721ms DE SS-39 | free-node', 'NF013 俄罗斯 256ms 0.3M TG3224ms 4Kian-08ff411ea1', 'NF014 244ms 0.2M TG1741ms 4FreeIran-b48f3a1e46', 'NF015 IT 260ms 0.5M TG2709ms 未知 SS-11 | free-node', 'NF016 219ms 0.1M TG3004ms 4Kian-5af4baf048', 'NF017 233ms 0.1M TG4637ms 🆔ar14n24b 🔒 VL-TCP- ']
+    proxies: ['NF001 香港 38ms 0.1M TG3175ms 4Nika-02454151cc', 'NF002 荷兰 209ms 0.8M TG2772ms 4Jadi-3b5e1f2f4e', NF003 IT 257ms 0.9M TG2829ms 意大利 (4), 'NF004 俄罗斯 216ms 0.7M TG2375ms 4Nika-22957defc9', 'NF005 法国 213ms 0.5M TG2427ms 4Mohsen-cb4ec1adda', 'NF006 德国 199ms 0.3M TG2028ms 4Kian-1d7958c0b3', 'NF007 澳洲 240ms 0.5M TG5103ms 🇦🇺AU_1|3.8MB/s', NF008 哈萨克 258ms 0.1M TG3153ms 俄罗斯 (23), NF009 EE 261ms 0.1M TG7366ms 阿拉伯联合酋长国, 'NF010 荷兰 235ms 0.1M TG3908ms 🇳🇱[www.v2nodes.com] ', NF011 IT 285ms 0.8M TG2248ms 意大利 (10), 'NF012 德国 220ms 0.2M TG1222ms 4Nika-ec16eb6fba', NF013 荷兰 268ms 0.1M TG5845ms 荷兰 (26), NF014 IT 275ms 0.8M TG2221ms 意大利 (2), NF015 IT 256ms 0.8M TG3328ms 意大利]
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 219ms 0.8M TG2015ms 4Mohsen-d273dcb779', 'NF002 IT 294ms 0.7M TG2311ms 未知 SS-01 | free-node', 'NF003 俄罗斯 200ms 0.3M TG2896ms 4Sarina-929e2e1834', NF004 阿联酋 222ms 0.1M TG4693ms 🇦🇪_阿拉伯联合酋长国 (3), 'NF005 UK 253ms 0.1M TG3091ms 4Nika-59d70d05b6', 'NF006 伊朗 251ms 0.1M TG7251ms 4Sarina-8cc83064c3', 'NF007 马来西亚 269ms 0.1M TG6457ms 🆔ar14n24b 🔒 VL-TCP- ', 'NF008 215ms 0.3M TG4082ms 4FreeIran-02cb4a3652', 'NF009 IT 281ms 0.5M TG1457ms 未知 SS-12 | free-node', NF010 俄罗斯 206ms 0.1M TG2029ms 🇷🇺_俄罗斯 (4), 'NF011 209ms 0.3M TG4255ms 4Mohsen-22f67fe194', 'NF012 IT 255ms 0.7M TG6721ms DE SS-39 | free-node', 'NF013 俄罗斯 256ms 0.3M TG3224ms 4Kian-08ff411ea1', 'NF014 244ms 0.2M TG1741ms 4FreeIran-b48f3a1e46', 'NF015 IT 260ms 0.5M TG2709ms 未知 SS-11 | free-node', 'NF016 219ms 0.1M TG3004ms 4Kian-5af4baf048', 'NF017 233ms 0.1M TG4637ms 🆔ar14n24b 🔒 VL-TCP- ']
+    proxies: ['NF001 香港 38ms 0.1M TG3175ms 4Nika-02454151cc', 'NF002 荷兰 209ms 0.8M TG2772ms 4Jadi-3b5e1f2f4e', NF003 IT 257ms 0.9M TG2829ms 意大利 (4), 'NF004 俄罗斯 216ms 0.7M TG2375ms 4Nika-22957defc9', 'NF005 法国 213ms 0.5M TG2427ms 4Mohsen-cb4ec1adda', 'NF006 德国 199ms 0.3M TG2028ms 4Kian-1d7958c0b3', 'NF007 澳洲 240ms 0.5M TG5103ms 🇦🇺AU_1|3.8MB/s', NF008 哈萨克 258ms 0.1M TG3153ms 俄罗斯 (23), NF009 EE 261ms 0.1M TG7366ms 阿拉伯联合酋长国, 'NF010 荷兰 235ms 0.1M TG3908ms 🇳🇱[www.v2nodes.com] ', NF011 IT 285ms 0.8M TG2248ms 意大利 (10), 'NF012 德国 220ms 0.2M TG1222ms 4Nika-ec16eb6fba', NF013 荷兰 268ms 0.1M TG5845ms 荷兰 (26), NF014 IT 275ms 0.8M TG2221ms 意大利 (2), NF015 IT 256ms 0.8M TG3328ms 意大利]
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
