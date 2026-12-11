@@ -26,11 +26,6 @@
         "nf009",
         "nf010",
         "nf011",
-        "nf012",
-        "nf013",
-        "nf014",
-        "nf015",
-        "nf016",
         "direct"
       ],
       "default": "nf001"
@@ -38,129 +33,33 @@
     {
       "type": "vless",
       "tag": "nf001",
-      "server": "47.251.163.147",
+      "server": "beeswithreceipts.wiki",
       "server_port": 443,
-      "uuid": "0aa4c943-cb18-4c8c-80be-34424b93ee29",
+      "uuid": "106a7dd1-8701-4016-82fb-eb75226390ff",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "www.microsoft.com",
+        "server_name": "beeswithreceipts.wiki",
         "reality": {
           "enabled": true,
-          "public_key": "MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA",
-          "short_id": "d981ca1f40d41290"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf002",
-      "server": "87.58.203.176",
-      "server_port": 8443,
-      "uuid": "6e79ac0c-fe6a-4160-9ce3-27bc98a8d8dd",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "nl15.zelviroi.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
-          "short_id": "7da3ba09a037e956"
+          "public_key": "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo",
+          "short_id": ""
         }
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "nf003",
-      "server": "202.50.253.72",
+      "tag": "nf002",
+      "server": "202.50.253.99",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "nf004",
-      "server": "images.happylumenplot.org",
-      "server_port": 443,
-      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "images.happylumenplot.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "rJX1BTUJa7hJtmw2W_KqqI0S6wlE5kJqPUWEGceQe0A",
-          "short_id": "24fc9fbbc46338ea"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "media.v2.ObjectService"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf005",
-      "server": "153.56.231.249",
-      "server_port": 443,
-      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "b1fca7g.pl11.hopnode.icu",
-        "reality": {
-          "enabled": true,
-          "public_key": "IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ",
-          "short_id": "761e084bfa7e0c78"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "9de69a52a650"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf006",
-      "server": "178.130.46.232",
-      "server_port": 443,
-      "uuid": "f7b5d933-d966-46f2-bf16-7824eeb41dfc",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "nl01.oasisv.su",
-        "reality": {
-          "enabled": true,
-          "public_key": "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs",
-          "short_id": "e632bdae512b4ccc"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf007",
-      "server": "85.10.147.85",
-      "server_port": 443,
-      "uuid": "159f66ab-622a-4760-9b41-3e4b6be8736f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "vk.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA",
-          "short_id": "7c41e6ab7c162a95"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf008",
-      "server": "6d0d3ct.se5.h1clayd.shop",
+      "tag": "nf003",
+      "server": "196.196.148.227",
       "server_port": 443,
       "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
       "tls": {
@@ -175,35 +74,44 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "nf009",
-      "server": "131.123.13.211",
-      "server_port": 443,
-      "uuid": "d5b9b669-40f8-4cbb-9920-073e63301391",
-      "flow": "xtls-rprx-vision",
+      "type": "trojan",
+      "tag": "nf004",
+      "server": "sclass-c2.catcat321.com",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "fi-sn.shelter-vpn.site",
-        "reality": {
-          "enabled": true,
-          "public_key": "g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk",
-          "short_id": "fd68f2d46eb72c06"
-        }
+        "server_name": "hk.catxstar.com"
       }
     },
     {
-      "type": "vmess",
-      "tag": "nf010",
-      "server": "172.236.252.162",
+      "type": "vless",
+      "tag": "nf005",
+      "server": "196.240.4.22",
       "server_port": 443,
-      "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
-      "security": "auto",
-      "alter_id": 0
+      "uuid": "4c922a45-0f84-449e-8bc9-99d9e2b7cf06",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "4c922a45.ferrin.uk"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "nf006",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "srv-17e124.21freedom.net"
+      }
     },
     {
       "type": "vless",
-      "tag": "nf011",
+      "tag": "nf007",
       "server": "135.126.12.79",
       "server_port": 443,
       "uuid": "829550b4-590f-4394-a72e-18028629a1fb",
@@ -222,60 +130,42 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "nf012",
+      "tag": "nf008",
+      "server": "202.50.253.45",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "nf009",
+      "server": "201.8.64.237",
+      "server_port": 2443,
+      "uuid": "c08b5740-a41e-443e-b01e-03546fa3778e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "esta2.skiki.pro",
+        "reality": {
+          "enabled": true,
+          "public_key": "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q",
+          "short_id": "9fc3bd7cfb5bf8ff"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "nf010",
       "server": "202.50.253.54",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "nf013",
-      "server": "130.78.23.12",
-      "server_port": 443,
-      "uuid": "2b884bbc-5674-4360-a782-62189b5ec314",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "de3.global-cdn.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg",
-          "short_id": "f7d0420b8ab26060"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf014",
-      "server": "87.58.203.180",
-      "server_port": 8443,
-      "uuid": "655be710-3419-4bd8-8e74-27636bb9f041",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "nl15.zelviroi.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
-          "short_id": "7da3ba09a037e956"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "nf015",
-      "server": "202.50.253.99",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "nf016",
-      "server": "202.50.253.18",
+      "tag": "nf011",
+      "server": "202.50.253.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
