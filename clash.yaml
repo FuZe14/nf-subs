@@ -5,109 +5,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 波兰 236ms 4.5M TG2307ms 4FreeIran-702fcfc079'
-    server: images.happylumenplot.org
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '6bdb99f8-ff57-48de-bc83-f81339e95337'
-    tls: true
-    servername: images.happylumenplot.org
-    network: grpc
-    reality-opts:
-      public-key: rJX1BTUJa7hJtmw2W_KqqI0S6wlE5kJqPUWEGceQe0A
-      short-id: 24fc9fbbc46338ea
-    client-fingerprint: firefox
-  - name: 'NF002 荷兰 197ms 1.6M TG3980ms 4Sarina-93e3d1469a'
-    server: 135.126.12.79
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '12582165-5beb-49b2-bab5-d3160cb2bc43'
-    tls: true
-    servername: 'netherlands.please-ne-bante.site'
-    network: ws
-    ws-opts:
-      path: '/ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET'
-      headers:
-        Host: 'netherlands.please-ne-bante.site'
-  - name: 'NF003 俄罗斯 219ms 1.3M TG3019ms 4Nika-8eaa9fdfaf'
-    server: 85.10.147.85
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '159f66ab-622a-4760-9b41-3e4b6be8736f'
-    tls: true
-    servername: vk.ru
-    reality-opts:
-      public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
-      short-id: 7c41e6ab7c162a95
-    client-fingerprint: chrome
-    flow: 'xtls-rprx-vision'
-  - name: 'NF004 日本 112ms 0.1M TG6153ms 4Jadi-aa389ee716'
-    server: 151.241.128.146
-    port: 4430
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '57beeeb0-03fc-4fc9-94da-7604488a7134'
-    tls: true
-    servername: psstatic.cdn.bcebos.com
-    reality-opts:
-      public-key: iE3EoCDzsS7tTRt7icQDxGYbDd_j_4TDk00y6Nd5Lhs
-      short-id: ade96cf50b4b
-    client-fingerprint: firefox
-    flow: 'xtls-rprx-vision'
-  - name: NF005 SC 275ms 0.1M TG1593ms 🇸🇨_塞舌尔 (27)
-    server: 196.196.148.187
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '55bd4521-3f45-4749-9855-6f37d0140984'
-    tls: true
-    servername: 33999at.de22.hopnode.icu
-    reality-opts:
-      public-key: 'HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q'
-      short-id: 217d9020b82aa769
-    client-fingerprint: chrome
-    flow: 'xtls-rprx-vision'
-  - name: 'NF006 UK 251ms 0.1M TG2670ms 未知 VLESS-22 | free-n'
-    server: 196.240.4.22
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '4c922a45-0f84-449e-8bc9-99d9e2b7cf06'
-    tls: true
-    servername: 4c922a45.ferrin.uk
-    network: xhttp
-  - name: NF007 美国 236ms 0.2M TG5852ms 🇺🇸_美国 (2)
-    server: 'sclass-c2.catcat321.com'
-    port: 20003
-    udp: true
-    skip-cert-verify: false
-    type: trojan
-    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
-    sni: hk.catxstar.com
-  - name: 'NF008 EE 235ms 0.1M TG3688ms 4Nika-faec39f7bf'
-    server: 212.2.36.103
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '6b15d456-3843-411d-9812-da7a57df4e0a'
-    tls: true
-    servername: 'e9cc2et.se-p1.hopnode.icu'
-    reality-opts:
-      public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-      short-id: a712c20c9ae9fc24
-    client-fingerprint: chrome
-    flow: 'xtls-rprx-vision'
-  - name: 'NF009 荷兰 224ms 1.2M TG5944ms 4Kian-023f644c9b'
+  - name: 'NF001 荷兰 227ms 0.5M TG4051ms 4Kian-023f644c9b'
     server: 201.8.64.237
     port: 2443
     udp: true
@@ -121,29 +19,116 @@ proxies:
       short-id: 9fc3bd7cfb5bf8ff
     client-fingerprint: firefox
     flow: 'xtls-rprx-vision'
-  - name: NF010 荷兰 225ms 0.3M TG1326ms 🇳🇱_荷兰 (3)
-    server: c2a3fcg.de27.hopnode.icu
+  - name: NF002 德国 192ms 0.1M TG4166ms 🇩🇪_德国 (56)
+    server: 130.78.23.12
     port: 443
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: 'e3a5bf36-5607-4fc7-bd56-a11d335e204b'
+    uuid: '2b884bbc-5674-4360-a782-62189b5ec314'
     tls: true
-    servername: c2a3fcg.de27.hopnode.icu
+    servername: 'de3.global-cdn.org'
+    reality-opts:
+      public-key: 'bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg'
+      short-id: f7d0420b8ab26060
+    client-fingerprint: firefox
+    flow: 'xtls-rprx-vision'
+  - name: 'NF003 波兰 210ms 0.6M TG2970ms 4FreeIran-702fcfc079'
+    server: images.happylumenplot.org
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: '6bdb99f8-ff57-48de-bc83-f81339e95337'
+    tls: true
+    servername: images.happylumenplot.org
     network: grpc
     reality-opts:
-      public-key: 'l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s'
-      short-id: 54a479e84023e8c0
+      public-key: rJX1BTUJa7hJtmw2W_KqqI0S6wlE5kJqPUWEGceQe0A
+      short-id: 24fc9fbbc46338ea
     client-fingerprint: firefox
+  - name: NF004 IT 240ms 0.6M TG3133ms 🇮🇹_意大利 (9)
+    server: 202.50.253.63
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: 'NF005 俄罗斯 221ms 0.1M TG2493ms 4Nika-8eaa9fdfaf'
+    server: 85.10.147.85
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: '159f66ab-622a-4760-9b41-3e4b6be8736f'
+    tls: true
+    servername: vk.ru
+    reality-opts:
+      public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
+      short-id: 7c41e6ab7c162a95
+    client-fingerprint: chrome
+    flow: 'xtls-rprx-vision'
+  - name: NF006 SC 249ms 0.1M TG6812ms 🇸🇨_塞舌尔 (21)
+    server: 196.196.148.227
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: '2d0e52a0-2600-46a2-9b98-14ac868ce341'
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+    client-fingerprint: firefox
+  - name: 'NF007 荷兰 234ms 0.3M TG4020ms 4Kian-4e1262f20c'
+    server: 135.126.12.79
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: '12582165-5beb-49b2-bab5-d3160cb2bc43'
+    tls: true
+    servername: 'netherlands.please-ne-bante.site'
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: 'netherlands.please-ne-bante.site'
+  - name: NF008 IT 249ms 0.6M TG2963ms 🇮🇹_意大利 (4)
+    server: 202.50.253.72
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: NF009 IT 260ms 0.3M TG3276ms 🇮🇹_意大利 (3)
+    server: 202.50.253.99
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: NF010 IT 272ms 0.1M TG1265ms 🇮🇹_意大利 (7)
+    server: 202.50.253.45
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 波兰 236ms 4.5M TG2307ms 4FreeIran-702fcfc079', 'NF002 荷兰 197ms 1.6M TG3980ms 4Sarina-93e3d1469a', 'NF003 俄罗斯 219ms 1.3M TG3019ms 4Nika-8eaa9fdfaf', 'NF004 日本 112ms 0.1M TG6153ms 4Jadi-aa389ee716', NF005 SC 275ms 0.1M TG1593ms 🇸🇨_塞舌尔 (27), 'NF006 UK 251ms 0.1M TG2670ms 未知 VLESS-22 | free-n', NF007 美国 236ms 0.2M TG5852ms 🇺🇸_美国 (2), 'NF008 EE 235ms 0.1M TG3688ms 4Nika-faec39f7bf', 'NF009 荷兰 224ms 1.2M TG5944ms 4Kian-023f644c9b', NF010 荷兰 225ms 0.3M TG1326ms 🇳🇱_荷兰 (3)]
+    proxies: ['NF001 荷兰 227ms 0.5M TG4051ms 4Kian-023f644c9b', NF002 德国 192ms 0.1M TG4166ms 🇩🇪_德国 (56), 'NF003 波兰 210ms 0.6M TG2970ms 4FreeIran-702fcfc079', NF004 IT 240ms 0.6M TG3133ms 🇮🇹_意大利 (9), 'NF005 俄罗斯 221ms 0.1M TG2493ms 4Nika-8eaa9fdfaf', NF006 SC 249ms 0.1M TG6812ms 🇸🇨_塞舌尔 (21), 'NF007 荷兰 234ms 0.3M TG4020ms 4Kian-4e1262f20c', NF008 IT 249ms 0.6M TG2963ms 🇮🇹_意大利 (4), NF009 IT 260ms 0.3M TG3276ms 🇮🇹_意大利 (3), NF010 IT 272ms 0.1M TG1265ms 🇮🇹_意大利 (7)]
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 波兰 236ms 4.5M TG2307ms 4FreeIran-702fcfc079', 'NF002 荷兰 197ms 1.6M TG3980ms 4Sarina-93e3d1469a', 'NF003 俄罗斯 219ms 1.3M TG3019ms 4Nika-8eaa9fdfaf', 'NF004 日本 112ms 0.1M TG6153ms 4Jadi-aa389ee716', NF005 SC 275ms 0.1M TG1593ms 🇸🇨_塞舌尔 (27), 'NF006 UK 251ms 0.1M TG2670ms 未知 VLESS-22 | free-n', NF007 美国 236ms 0.2M TG5852ms 🇺🇸_美国 (2), 'NF008 EE 235ms 0.1M TG3688ms 4Nika-faec39f7bf', 'NF009 荷兰 224ms 1.2M TG5944ms 4Kian-023f644c9b', NF010 荷兰 225ms 0.3M TG1326ms 🇳🇱_荷兰 (3)]
+    proxies: ['NF001 荷兰 227ms 0.5M TG4051ms 4Kian-023f644c9b', NF002 德国 192ms 0.1M TG4166ms 🇩🇪_德国 (56), 'NF003 波兰 210ms 0.6M TG2970ms 4FreeIran-702fcfc079', NF004 IT 240ms 0.6M TG3133ms 🇮🇹_意大利 (9), 'NF005 俄罗斯 221ms 0.1M TG2493ms 4Nika-8eaa9fdfaf', NF006 SC 249ms 0.1M TG6812ms 🇸🇨_塞舌尔 (21), 'NF007 荷兰 234ms 0.3M TG4020ms 4Kian-4e1262f20c', NF008 IT 249ms 0.6M TG2963ms 🇮🇹_意大利 (4), NF009 IT 260ms 0.3M TG3276ms 🇮🇹_意大利 (3), NF010 IT 272ms 0.1M TG1265ms 🇮🇹_意大利 (7)]
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
