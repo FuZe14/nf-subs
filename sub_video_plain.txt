@@ -1,2 +1,2 @@
-vless://c08b5740-a41e-443e-b01e-03546fa3778e@201.8.64.237:2443?encryption=none&type=tcp&security=reality&sni=esta2.skiki.pro&fp=firefox&flow=xtls-rprx-vision&pbk=-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q&sid=9fc3bd7cfb5bf8ff#VIDEO01%20%E8%8D%B7%E5%85%B0%200.5M
-vless://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?encryption=none&type=tcp&security=reality&sni=de3.global-cdn.org&fp=firefox&flow=xtls-rprx-vision&pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&sid=f7d0420b8ab26060#VIDEO02%20%E5%BE%B7%E5%9B%BD%200.1M
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999#VIDEO01%20IT%200.5M
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#VIDEO02%20IT%200.0M
