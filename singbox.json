@@ -32,6 +32,42 @@
     {
       "type": "vless",
       "tag": "nf001",
+      "server": "201.8.64.237",
+      "server_port": 2443,
+      "uuid": "c08b5740-a41e-443e-b01e-03546fa3778e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "esta2.skiki.pro",
+        "reality": {
+          "enabled": true,
+          "public_key": "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q",
+          "short_id": "9fc3bd7cfb5bf8ff"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "nf002",
+      "server": "130.78.23.12",
+      "server_port": 443,
+      "uuid": "2b884bbc-5674-4360-a782-62189b5ec314",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "de3.global-cdn.org",
+        "reality": {
+          "enabled": true,
+          "public_key": "bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg",
+          "short_id": "f7d0420b8ab26060"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "nf003",
       "server": "images.happylumenplot.org",
       "server_port": 443,
       "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
@@ -51,27 +87,16 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "nf002",
-      "server": "135.126.12.79",
-      "server_port": 443,
-      "uuid": "12582165-5beb-49b2-bab5-d3160cb2bc43",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "netherlands.please-ne-bante.site"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "headers": {
-          "Host": "netherlands.please-ne-bante.site"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "nf004",
+      "server": "202.50.253.63",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "nf003",
+      "tag": "nf005",
       "server": "85.10.147.85",
       "server_port": 443,
       "uuid": "159f66ab-622a-4760-9b41-3e4b6be8736f",
@@ -89,120 +114,63 @@
     },
     {
       "type": "vless",
-      "tag": "nf004",
-      "server": "151.241.128.146",
-      "server_port": 4430,
-      "uuid": "57beeeb0-03fc-4fc9-94da-7604488a7134",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "psstatic.cdn.bcebos.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "iE3EoCDzsS7tTRt7icQDxGYbDd_j_4TDk00y6Nd5Lhs",
-          "short_id": "ade96cf50b4b"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf005",
-      "server": "196.196.148.187",
-      "server_port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "33999at.de22.hopnode.icu",
-        "reality": {
-          "enabled": true,
-          "public_key": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q",
-          "short_id": "217d9020b82aa769"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "nf006",
-      "server": "196.240.4.22",
+      "server": "196.196.148.227",
       "server_port": 443,
-      "uuid": "4c922a45-0f84-449e-8bc9-99d9e2b7cf06",
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "4c922a45.ferrin.uk"
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "reality": {
+          "enabled": true,
+          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+          "short_id": "5d790b096b251cd7"
+        }
       }
     },
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "nf007",
-      "server": "sclass-c2.catcat321.com",
-      "server_port": 20003,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "hk.catxstar.com"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf008",
-      "server": "212.2.36.103",
+      "server": "135.126.12.79",
       "server_port": 443,
-      "uuid": "6b15d456-3843-411d-9812-da7a57df4e0a",
-      "flow": "xtls-rprx-vision",
+      "uuid": "12582165-5beb-49b2-bab5-d3160cb2bc43",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "e9cc2et.se-p1.hopnode.icu",
-        "reality": {
-          "enabled": true,
-          "public_key": "UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8",
-          "short_id": "a712c20c9ae9fc24"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf009",
-      "server": "201.8.64.237",
-      "server_port": 2443,
-      "uuid": "c08b5740-a41e-443e-b01e-03546fa3778e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "esta2.skiki.pro",
-        "reality": {
-          "enabled": true,
-          "public_key": "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q",
-          "short_id": "9fc3bd7cfb5bf8ff"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf010",
-      "server": "c2a3fcg.de27.hopnode.icu",
-      "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "c2a3fcg.de27.hopnode.icu",
-        "reality": {
-          "enabled": true,
-          "public_key": "l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s",
-          "short_id": "54a479e84023e8c0"
-        }
+        "server_name": "netherlands.please-ne-bante.site"
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "7b9452553f64"
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "netherlands.please-ne-bante.site"
+        }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "nf008",
+      "server": "202.50.253.72",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "nf009",
+      "server": "202.50.253.99",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "nf010",
+      "server": "202.50.253.45",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",
