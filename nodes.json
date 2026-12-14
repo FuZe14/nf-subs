@@ -1,94 +1,44 @@
 {
-  "generated_at": "20261213-003022",
-  "best": 4,
-  "all": 14,
+  "generated_at": "20261214-210754",
+  "best": 1,
+  "all": 16,
   "fast": 0,
-  "web": 5,
+  "web": 3,
   "tg": 3,
-  "now": 14,
+  "now": 16,
   "clean": 0,
-  "video": 1,
-  "lines": 4,
+  "video": 2,
+  "lines": 1,
   "meta": {
-    "tested": 1643,
-    "servable": 14
+    "tested": 1647,
+    "servable": 16
   },
   "purity": {
-    "clean": 5,
-    "proxy": 7,
-    "dc": 7
+    "proxy": 12,
+    "unknown": 7,
+    "dc": 7,
+    "clean": 3
   },
   "countries": [
     "IT"
   ],
   "nodes": [
     {
-      "display_name": "NF001 IT 261ms 0.5M TG1342ms 🇮🇹_意大利 (5)",
+      "display_name": "NF001 IT 265ms 0.6M TG3046ms DE SS-51 | free-node",
       "proto": "ss",
-      "host": "202.50.253.99",
+      "host": "202.50.253.63",
       "tg_ok": true,
-      "tg_ms": 1342.6,
+      "tg_ms": 3046.4,
       "port": "19999",
-      "tcp_ms": 261.60449999952107,
-      "real_ms": 1848.0,
+      "tcp_ms": 265.0199999989127,
+      "real_ms": 579.6,
       "country": "IT",
       "country_name": "IT",
-      "speed_mbps": 0.49,
-      "score": 15.05,
-      "purity": "proxy",
-      "egress_ip": "80.174.118.99",
-      "egress_cc": "IT"
-    },
-    {
-      "display_name": "NF002 IT 244ms 0.7M TG3816ms 🇮🇹_意大利 (8)",
-      "proto": "ss",
-      "host": "202.50.253.18",
-      "tg_ok": true,
-      "tg_ms": 3816.1,
-      "port": "19999",
-      "tcp_ms": 244.59329999990587,
-      "real_ms": 1624.2,
-      "country": "IT",
-      "country_name": "IT",
-      "speed_mbps": 0.67,
-      "score": 14.3,
-      "purity": "proxy",
-      "egress_ip": "80.174.118.148",
-      "egress_cc": "IT"
-    },
-    {
-      "display_name": "NF003 IT 263ms 0.7M TG3671ms 🇮🇹_意大利 (7)",
-      "proto": "ss",
-      "host": "202.50.253.81",
-      "tg_ok": true,
-      "tg_ms": 3671.0,
-      "port": "19999",
-      "tcp_ms": 263.24320000094303,
-      "real_ms": 817.9,
-      "country": "IT",
-      "country_name": "IT",
-      "speed_mbps": 0.66,
-      "score": 13.98,
-      "purity": "proxy",
-      "egress_ip": "80.174.118.78",
-      "egress_cc": "IT"
-    },
-    {
-      "display_name": "NF004 IT 271ms 0.7M TG4734ms 🇮🇹_意大利 (2)",
-      "proto": "ss",
-      "host": "202.50.253.36",
-      "tg_ok": true,
-      "tg_ms": 4734.8,
-      "port": "19999",
-      "tcp_ms": 271.40089999920747,
-      "real_ms": 782.2,
-      "country": "IT",
-      "country_name": "IT",
-      "speed_mbps": 0.67,
-      "score": 13.69,
-      "purity": "proxy",
-      "egress_ip": "80.174.118.153",
-      "egress_cc": "IT"
+      "speed_mbps": 0.63,
+      "score": 13.76,
+      "purity": null,
+      "egress_ip": null,
+      "egress_cc": null
     }
   ]
 }
