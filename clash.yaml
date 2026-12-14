@@ -5,32 +5,8 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: NF001 IT 261ms 0.5M TG1342ms 🇮🇹_意大利 (5)
-    server: 202.50.253.99
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF002 IT 244ms 0.7M TG3816ms 🇮🇹_意大利 (8)
-    server: 202.50.253.18
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF003 IT 263ms 0.7M TG3671ms 🇮🇹_意大利 (7)
-    server: 202.50.253.81
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF004 IT 271ms 0.7M TG4734ms 🇮🇹_意大利 (2)
-    server: 202.50.253.36
+  - name: 'NF001 IT 265ms 0.6M TG3046ms DE SS-51 | free-node'
+    server: 202.50.253.63
     port: 19999
     udp: true
     skip-cert-verify: false
@@ -40,12 +16,12 @@ proxies:
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: [NF001 IT 261ms 0.5M TG1342ms 🇮🇹_意大利 (5), NF002 IT 244ms 0.7M TG3816ms 🇮🇹_意大利 (8), NF003 IT 263ms 0.7M TG3671ms 🇮🇹_意大利 (7), NF004 IT 271ms 0.7M TG4734ms 🇮🇹_意大利 (2)]
+    proxies: ['NF001 IT 265ms 0.6M TG3046ms DE SS-51 | free-node']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: [NF001 IT 261ms 0.5M TG1342ms 🇮🇹_意大利 (5), NF002 IT 244ms 0.7M TG3816ms 🇮🇹_意大利 (8), NF003 IT 263ms 0.7M TG3671ms 🇮🇹_意大利 (7), NF004 IT 271ms 0.7M TG4734ms 🇮🇹_意大利 (2)]
+    proxies: ['NF001 IT 265ms 0.6M TG3046ms DE SS-51 | free-node']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
