@@ -22,8 +22,6 @@
         "nf005",
         "nf006",
         "nf007",
-        "nf008",
-        "nf009",
         "direct"
       ],
       "default": "nf001"
@@ -31,7 +29,7 @@
     {
       "type": "vmess",
       "tag": "nf001",
-      "server": "158.173.134.208",
+      "server": "45.43.206.125",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -45,23 +43,15 @@
     {
       "type": "shadowsocks",
       "tag": "nf002",
-      "server": "43.160.158.197",
-      "server_port": 18888,
-      "method": "chacha20-ietf-poly1305",
-      "password": "4b6bc6ca5a8dc860"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "nf003",
-      "server": "202.50.253.36",
+      "server": "202.50.253.54",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "nf004",
-      "server": "178.93.212.96",
+      "tag": "nf003",
+      "server": "178.93.212.231",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -73,58 +63,41 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "nf005",
-      "server": "173.232.182.168",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "type": "hysteria2",
+      "tag": "nf004",
+      "server": "dehs5rob.easyiran.org",
+      "server_port": 49279,
+      "password": "nugyyys07r3jmobg",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "xmfhlpy.com"
+        "server_name": "dehs5rob.easyiran.org"
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "uc2o7jf2x4v7ftp7"
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "nf005",
+      "server": "202.50.253.36",
+      "server_port": 2999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
       "tag": "nf006",
-      "server": "202.50.253.63",
+      "server": "202.50.253.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "nf007",
-      "server": "passgertuntls04.passershopir9803.top",
-      "server_port": 443,
-      "uuid": "a049f3d8-e46c-48ce-9dfc-f90aeb2b60a0",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "passgerdir02.passershopir9803.top"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vr1027",
-        "headers": {
-          "Host": "passgerdir02.passershopir9803.top"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "nf008",
-      "server": "202.50.253.72",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "nf009",
-      "server": "202.50.253.99",
+      "server": "202.50.253.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
