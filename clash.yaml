@@ -5,41 +5,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 德国 224ms 1.0M TG1784ms 🇩🇪 德国 | DEU #10'
-    server: 82.153.62.90
-    port: 19999
+  - name: 'NF001 新加坡 67ms 1.4M TG2833ms @OutlineReleasedKey'
+    server: 'sclass-c2.catcat321.com'
+    port: 20003
     udp: true
     skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF002 英国 227ms 1.7M TG2249ms 🇬🇧_英国 (14)
-    server: 82.153.62.190
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF003 乌克兰 231ms 1.2M TG2112ms 🇺🇦_乌克兰 (8)
-    server: 188.191.111.19
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF004 IT 277ms 0.6M TG2392ms 🇮🇹_意大利 (16)
-    server: 202.50.253.63
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF005 美国 260ms 0.5M TG4934ms 🇺🇸_美国 (86)
-    server: 176.126.194.17
-    port: 1270
+    type: trojan
+    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
+    sni: hk.catxstar.com
+  - name: 'NF002 美国 200ms 0.8M TG2561ms 🇺🇸 美国 | USA'
+    server: 173.232.182.114
+    port: 11371
     udp: true
     skip-cert-verify: false
     type: vmess
@@ -48,65 +24,8 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 'NF006 荷兰 217ms 0.1M TG2941ms 4FreeIran-d04cab1c9e'
-    server: 91.196.163.185
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: 'fda89998-7e9a-4494-857a-cd0d00661b58'
-    tls: true
-    servername: uk1.connectsuite.org
-    network: ws
-    ws-opts:
-      path: '/cdn-cgi/ws'
-      headers:
-        Host: uk1.connectsuite.org
-  - name: NF007 新加坡 342ms 0.3M TG4765ms 🇸🇬_新加坡 (5)
-    server: 158.173.142.208
-    port: 1270
-    udp: true
-    skip-cert-verify: false
-    type: vmess
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: NF008 英国 188ms 0.5M TG2327ms 🇬🇧_英国 (19)
-    server: 82.153.62.36
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF009 IT 243ms 0.3M TG1251ms 🇮🇹_意大利 (10)
-    server: 202.50.253.18
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF010 英国 190ms 0.3M TG1637ms 🇬🇧_英国 (13)
-    server: 82.153.62.9
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF011 IT 259ms 0.5M TG4783ms 🇮🇹_意大利 (12)
-    server: 202.50.253.36
-    port: 2999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: NF012 IT 256ms 0.3M TG2478ms 🇮🇹_意大利 (3)
-    server: 202.50.253.72
+  - name: 'NF003 德国 260ms 0.1M TG2969ms 🇩🇪 德国 | DEU #11'
+    server: 151.242.31.18
     port: 19999
     udp: true
     skip-cert-verify: false
@@ -116,12 +35,12 @@ proxies:
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 德国 224ms 1.0M TG1784ms 🇩🇪 德国 | DEU #10', NF002 英国 227ms 1.7M TG2249ms 🇬🇧_英国 (14), NF003 乌克兰 231ms 1.2M TG2112ms 🇺🇦_乌克兰 (8), NF004 IT 277ms 0.6M TG2392ms 🇮🇹_意大利 (16), NF005 美国 260ms 0.5M TG4934ms 🇺🇸_美国 (86), 'NF006 荷兰 217ms 0.1M TG2941ms 4FreeIran-d04cab1c9e', NF007 新加坡 342ms 0.3M TG4765ms 🇸🇬_新加坡 (5), NF008 英国 188ms 0.5M TG2327ms 🇬🇧_英国 (19), NF009 IT 243ms 0.3M TG1251ms 🇮🇹_意大利 (10), NF010 英国 190ms 0.3M TG1637ms 🇬🇧_英国 (13), NF011 IT 259ms 0.5M TG4783ms 🇮🇹_意大利 (12), NF012 IT 256ms 0.3M TG2478ms 🇮🇹_意大利 (3)]
+    proxies: ['NF001 新加坡 67ms 1.4M TG2833ms @OutlineReleasedKey', 'NF002 美国 200ms 0.8M TG2561ms 🇺🇸 美国 | USA', 'NF003 德国 260ms 0.1M TG2969ms 🇩🇪 德国 | DEU #11']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 德国 224ms 1.0M TG1784ms 🇩🇪 德国 | DEU #10', NF002 英国 227ms 1.7M TG2249ms 🇬🇧_英国 (14), NF003 乌克兰 231ms 1.2M TG2112ms 🇺🇦_乌克兰 (8), NF004 IT 277ms 0.6M TG2392ms 🇮🇹_意大利 (16), NF005 美国 260ms 0.5M TG4934ms 🇺🇸_美国 (86), 'NF006 荷兰 217ms 0.1M TG2941ms 4FreeIran-d04cab1c9e', NF007 新加坡 342ms 0.3M TG4765ms 🇸🇬_新加坡 (5), NF008 英国 188ms 0.5M TG2327ms 🇬🇧_英国 (19), NF009 IT 243ms 0.3M TG1251ms 🇮🇹_意大利 (10), NF010 英国 190ms 0.3M TG1637ms 🇬🇧_英国 (13), NF011 IT 259ms 0.5M TG4783ms 🇮🇹_意大利 (12), NF012 IT 256ms 0.3M TG2478ms 🇮🇹_意大利 (3)]
+    proxies: ['NF001 新加坡 67ms 1.4M TG2833ms @OutlineReleasedKey', 'NF002 美国 200ms 0.8M TG2561ms 🇺🇸 美国 | USA', 'NF003 德国 260ms 0.1M TG2969ms 🇩🇪 德国 | DEU #11']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
