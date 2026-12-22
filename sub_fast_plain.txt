@@ -1,1 +1,2 @@
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?type=tcp&sni=hk.catxstar.com&path=%2F#FAST01%20%E6%96%B0%E5%8A%A0%E5%9D%A1%201.4M
+vmess://eyJ2IjoiMiIsInBzIjoiRkFTVDAxIOacquefpSA4LjJNIiwiYWRkIjoiNjIuNDEuMzcuOCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
+vless://6b27a65e-7f63-44d4-8da0-4aadfca939ac@189.74.114.126:443?encryption=none&type=grpc&security=tls&sni=portal.noordeno.space&fp=ios&alpn=h2&serviceName=3e99d50d5740985d#FAST02%20%E8%8D%B7%E5%85%B0%202.2M
