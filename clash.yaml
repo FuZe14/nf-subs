@@ -5,49 +5,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 204ms 8.2M TG2598ms 🍉2@oneclickvpnkeys'
-    server: 62.41.37.8
+  - name: 'NF001 新加坡 72ms 0.7M TG2785ms @OutlineReleasedKey'
+    server: 'sclass-c2.catcat321.com'
+    port: 20003
+    udp: true
+    skip-cert-verify: false
+    type: trojan
+    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
+    sni: hk.catxstar.com
+  - name: 'NF002 德国 198ms 0.5M TG4896ms 🇩🇪 德国 | DEU 3'
+    server: 82.153.62.162
     port: 1270
-    udp: true
-    skip-cert-verify: false
-    type: vmess
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: 'NF002 荷兰 261ms 2.2M TG1180ms 🇳🇱 荷兰 | NLD 2'
-    server: 189.74.114.126
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '6b27a65e-7f63-44d4-8da0-4aadfca939ac'
-    tls: true
-    servername: portal.noordeno.space
-    network: grpc
-  - name: 'NF003 伊朗 274ms 0.5M TG3936ms 🇮🇷IR-🚀@VPNine1'
-    server: ot.digistoretg.ir
-    port: 8989
-    udp: true
-    skip-cert-verify: false
-    type: vmess
-    uuid: '2968bd61-5f63-4c82-8db1-d09ce9511948'
-    alterId: 0
-    cipher: auto
-  - name: 'NF004 德国 1010ms 0.1M TG2108ms 🇩🇪 德国 | DEU 13'
-    server: dl.shayanshopsoftnew.ir
-    port: 27822
-    udp: true
-    skip-cert-verify: true
-    type: hysteria2
-    password: 55sr4jfcmwvaddh4
-    sni: dl.shayanshopsoftnew.ir
-    obfs: salamander
-    obfs-password: eqzkfwjlso4xl4dn
-  - name: 'NF005 200ms 0.9M TG2782ms 🍉8@oneclickvpnkeys'
-    server: 217.216.243.6
-    port: 11371
     udp: true
     skip-cert-verify: false
     type: vmess
@@ -59,12 +27,12 @@ proxies:
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 204ms 8.2M TG2598ms 🍉2@oneclickvpnkeys', 'NF002 荷兰 261ms 2.2M TG1180ms 🇳🇱 荷兰 | NLD 2', 'NF003 伊朗 274ms 0.5M TG3936ms 🇮🇷IR-🚀@VPNine1', 'NF004 德国 1010ms 0.1M TG2108ms 🇩🇪 德国 | DEU 13', 'NF005 200ms 0.9M TG2782ms 🍉8@oneclickvpnkeys']
+    proxies: ['NF001 新加坡 72ms 0.7M TG2785ms @OutlineReleasedKey', 'NF002 德国 198ms 0.5M TG4896ms 🇩🇪 德国 | DEU 3']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 204ms 8.2M TG2598ms 🍉2@oneclickvpnkeys', 'NF002 荷兰 261ms 2.2M TG1180ms 🇳🇱 荷兰 | NLD 2', 'NF003 伊朗 274ms 0.5M TG3936ms 🇮🇷IR-🚀@VPNine1', 'NF004 德国 1010ms 0.1M TG2108ms 🇩🇪 德国 | DEU 13', 'NF005 200ms 0.9M TG2782ms 🍉8@oneclickvpnkeys']
+    proxies: ['NF001 新加坡 72ms 0.7M TG2785ms @OutlineReleasedKey', 'NF002 德国 198ms 0.5M TG4896ms 🇩🇪 德国 | DEU 3']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
