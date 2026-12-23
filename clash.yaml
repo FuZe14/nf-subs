@@ -5,17 +5,44 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 新加坡 72ms 0.7M TG2785ms @OutlineReleasedKey'
-    server: 'sclass-c2.catcat321.com'
-    port: 20003
+  - name: 'NF001 美国 194ms 0.2M TG2313ms 4Kian-aee5f474e2'
+    server: 'relieved-alexia-voice-google-7eb68f94.koyeb.app'
+    port: 443
     udp: true
     skip-cert-verify: false
-    type: trojan
-    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
-    sni: hk.catxstar.com
-  - name: 'NF002 德国 198ms 0.5M TG4896ms 🇩🇪 德国 | DEU 3'
-    server: 82.153.62.162
+    type: vless
+    uuid: '640943ce-18c9-4136-bc26-edd525292e1a'
+    tls: true
+    servername: 'relieved-alexia-voice-google-7eb68f94.koyeb.app'
+    network: ws
+    ws-opts:
+      path: /vless
+      headers:
+        Host: 'relieved-alexia-voice-google-7eb68f94.koyeb.app'
+  - name: 'NF002 德国 250ms 2.4M TG2474ms 🇩🇪 德国 | DEU 12'
+    server: 64.204.147.71
     port: 1270
+    udp: true
+    skip-cert-verify: false
+    type: vmess
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 'NF003 波兰 211ms 0.5M TG5244ms 🇵🇱 波兰 | POL 4'
+    server: e7331be64bb428269b9d0013.excloud.fun
+    port: 25014
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: '3736a333-65ab-4d59-a7c8-6f2023b4c930'
+    tls: true
+    servername: e7331be64bb428269b9d0013.excloud.fun
+    network: grpc
+  - name: 'NF004 美国 265ms 3.2M TG3925ms 🇺🇸 美国 | USA 6'
+    server: 40.27.216.51
+    port: 11371
     udp: true
     skip-cert-verify: false
     type: vmess
@@ -27,12 +54,12 @@ proxies:
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 新加坡 72ms 0.7M TG2785ms @OutlineReleasedKey', 'NF002 德国 198ms 0.5M TG4896ms 🇩🇪 德国 | DEU 3']
+    proxies: ['NF001 美国 194ms 0.2M TG2313ms 4Kian-aee5f474e2', 'NF002 德国 250ms 2.4M TG2474ms 🇩🇪 德国 | DEU 12', 'NF003 波兰 211ms 0.5M TG5244ms 🇵🇱 波兰 | POL 4', 'NF004 美国 265ms 3.2M TG3925ms 🇺🇸 美国 | USA 6']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 新加坡 72ms 0.7M TG2785ms @OutlineReleasedKey', 'NF002 德国 198ms 0.5M TG4896ms 🇩🇪 德国 | DEU 3']
+    proxies: ['NF001 美国 194ms 0.2M TG2313ms 4Kian-aee5f474e2', 'NF002 德国 250ms 2.4M TG2474ms 🇩🇪 德国 | DEU 12', 'NF003 波兰 211ms 0.5M TG5244ms 🇵🇱 波兰 | POL 4', 'NF004 美国 265ms 3.2M TG3925ms 🇺🇸 美国 | USA 6']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
