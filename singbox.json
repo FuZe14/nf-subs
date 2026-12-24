@@ -16,6 +16,7 @@
       "tag": "PROXY",
       "outbounds": [
         "nf001",
+        "nf002",
         "direct"
       ],
       "default": "nf001"
@@ -23,15 +24,34 @@
     {
       "type": "vmess",
       "tag": "nf001",
-      "server": "202.50.253.69",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "server": "lkj61hly0c9c.zozothedog.com",
+      "server_port": 2083,
+      "uuid": "cdc15bea-cd32-45bb-8843-e3e3e2171969",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "xmfhlpy.com"
+        "server_name": "lkj61hly0c9c.zozothedog.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "nf002",
+      "server": "aws16-beee.ir-learn.com",
+      "server_port": 443,
+      "uuid": "fd609c20-40c8-4ac8-a294-28f8a40bc6ad",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "aws16-beee.ir-learn.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=j5y3isv065cz6h8lyfhtqk5dsfianl9dilnlatetn8bx1mre0tahl7gc6z3zszve",
+        "headers": {
+          "Host": "aws16-beee.ir-learn.com"
+        }
       }
     },
     {
