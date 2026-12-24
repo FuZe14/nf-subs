@@ -16,66 +16,14 @@
       "tag": "PROXY",
       "outbounds": [
         "nf001",
-        "nf002",
-        "nf003",
-        "nf004",
         "direct"
       ],
       "default": "nf001"
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "nf001",
-      "server": "relieved-alexia-voice-google-7eb68f94.koyeb.app",
-      "server_port": 443,
-      "uuid": "640943ce-18c9-4136-bc26-edd525292e1a",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "relieved-alexia-voice-google-7eb68f94.koyeb.app"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "relieved-alexia-voice-google-7eb68f94.koyeb.app"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "nf002",
-      "server": "64.204.147.71",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf003",
-      "server": "e7331be64bb428269b9d0013.excloud.fun",
-      "server_port": 25014,
-      "uuid": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "e7331be64bb428269b9d0013.excloud.fun"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "nf004",
-      "server": "40.27.216.51",
+      "server": "202.50.253.69",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
