@@ -5,26 +5,40 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 IT 269ms 0.6M TG5447ms 🇮🇹 意大利 | ITA 5'
-    server: 202.50.253.69
-    port: 11371
+  - name: 'NF001 德国 210ms 0.1M TG2456ms 4FreeIran-d6ebfbf860'
+    server: lkj61hly0c9c.zozothedog.com
+    port: 2083
     udp: true
     skip-cert-verify: false
     type: vmess
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    uuid: 'cdc15bea-cd32-45bb-8843-e3e3e2171969'
     alterId: 0
     cipher: auto
     tls: true
-    servername: xmfhlpy.com
+    servername: lkj61hly0c9c.zozothedog.com
+  - name: 'NF002 美国 228ms 0.1M TG4646ms 4Jadi-376d72fdce'
+    server: 'aws16-beee.ir-learn.com'
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: 'fd609c20-40c8-4ac8-a294-28f8a40bc6ad'
+    tls: true
+    servername: 'aws16-beee.ir-learn.com'
+    network: ws
+    ws-opts:
+      path: '/Cpanel/Api/Logs/key=j5y3isv065cz6h8lyfhtqk5dsfianl9dilnlatetn8bx1mre0tahl7gc6z3zszve'
+      headers:
+        Host: 'aws16-beee.ir-learn.com'
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 IT 269ms 0.6M TG5447ms 🇮🇹 意大利 | ITA 5']
+    proxies: ['NF001 德国 210ms 0.1M TG2456ms 4FreeIran-d6ebfbf860', 'NF002 美国 228ms 0.1M TG4646ms 4Jadi-376d72fdce']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 IT 269ms 0.6M TG5447ms 🇮🇹 意大利 | ITA 5']
+    proxies: ['NF001 德国 210ms 0.1M TG2456ms 4FreeIran-d6ebfbf860', 'NF002 美国 228ms 0.1M TG4646ms 4Jadi-376d72fdce']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
