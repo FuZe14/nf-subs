@@ -1,43 +1,62 @@
 {
-  "generated_at": "20261225-003434",
-  "best": 1,
+  "generated_at": "20261225-010348",
+  "best": 2,
   "all": 9,
-  "fast": 1,
-  "web": 2,
+  "fast": 0,
+  "web": 1,
   "tg": 1,
   "now": 9,
   "clean": 0,
   "video": 1,
-  "lines": 1,
+  "lines": 2,
   "meta": {
-    "tested": 1623,
+    "tested": 231,
     "servable": 9
   },
   "purity": {
-    "unknown": 5,
-    "dc": 10,
-    "proxy": 2
+    "clean": 1,
+    "dc": 11,
+    "unknown": 1,
+    "proxy": 3
   },
   "countries": [
-    "IT"
+    "DE",
+    "US"
   ],
   "nodes": [
     {
-      "display_name": "NF001 IT 269ms 0.6M TG5447ms 🇮🇹 意大利 | ITA 5",
+      "display_name": "NF001 德国 210ms 0.1M TG2456ms 4FreeIran-d6ebfbf860",
       "proto": "vmess",
-      "host": "202.50.253.69",
+      "host": "lkj61hly0c9c.zozothedog.com",
       "tg_ok": true,
-      "tg_ms": 5447.6,
-      "port": 11371,
-      "tcp_ms": 269.2949999982375,
-      "real_ms": 3180.8,
-      "country": "IT",
-      "country_name": "IT",
-      "speed_mbps": 0.57,
-      "score": 17.66,
-      "purity": "proxy",
-      "egress_ip": "80.174.118.68",
-      "egress_cc": "IT"
+      "tg_ms": 2456.7,
+      "port": "2083",
+      "tcp_ms": 210.40160000120522,
+      "real_ms": 857.4,
+      "country": "DE",
+      "country_name": "德国",
+      "speed_mbps": 0.14,
+      "score": 58.0,
+      "purity": "dc",
+      "egress_ip": "91.107.155.119",
+      "egress_cc": "DE"
+    },
+    {
+      "display_name": "NF002 美国 228ms 0.1M TG4646ms 4Jadi-376d72fdce",
+      "proto": "vless",
+      "host": "aws16-beee.ir-learn.com",
+      "tg_ok": true,
+      "tg_ms": 4646.3,
+      "port": "443",
+      "tcp_ms": 228.48549999616807,
+      "real_ms": 2194.0,
+      "country": "US",
+      "country_name": "美国",
+      "speed_mbps": 0.11,
+      "score": 10.19,
+      "purity": "dc",
+      "egress_ip": "13.184.124.113",
+      "egress_cc": "US"
     }
   ]
 }
