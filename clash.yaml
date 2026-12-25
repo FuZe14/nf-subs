@@ -5,40 +5,56 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 德国 210ms 0.1M TG2456ms 4FreeIran-d6ebfbf860'
-    server: lkj61hly0c9c.zozothedog.com
-    port: 2083
-    udp: true
-    skip-cert-verify: false
-    type: vmess
-    uuid: 'cdc15bea-cd32-45bb-8843-e3e3e2171969'
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: lkj61hly0c9c.zozothedog.com
-  - name: 'NF002 美国 228ms 0.1M TG4646ms 4Jadi-376d72fdce'
-    server: 'aws16-beee.ir-learn.com'
+  - name: 'NF001 波兰 217ms 0.2M TG2944ms 4Mohsen-3cf4cba1d6'
+    server: 2.27.171.13
     port: 443
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: 'fd609c20-40c8-4ac8-a294-28f8a40bc6ad'
+    uuid: 'a560ae32-a2f9-4bcd-b1fc-e8b145c208fe'
     tls: true
-    servername: 'aws16-beee.ir-learn.com'
+    servername: sweetshop.freeprovider.online
     network: ws
     ws-opts:
-      path: '/Cpanel/Api/Logs/key=j5y3isv065cz6h8lyfhtqk5dsfianl9dilnlatetn8bx1mre0tahl7gc6z3zszve'
+      path: /api/track/visits
       headers:
-        Host: 'aws16-beee.ir-learn.com'
+        Host: sweetshop.freeprovider.online
+  - name: 'NF002 新加坡 364ms 0.5M TG4352ms 🇸🇬 新加坡|@ripaojiedian'
+    server: 91.124.168.6
+    port: 11371
+    udp: true
+    skip-cert-verify: false
+    type: vmess
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 'NF003 美国 265ms 0.2M TG3789ms 🇺🇸 美国 | USA #18'
+    server: 188.208.48.9
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: 'NF004 巴西 336ms 0.2M TG4065ms 🇧🇷[www.v2nodes.com] '
+    server: 151.244.213.27
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 德国 210ms 0.1M TG2456ms 4FreeIran-d6ebfbf860', 'NF002 美国 228ms 0.1M TG4646ms 4Jadi-376d72fdce']
+    proxies: ['NF001 波兰 217ms 0.2M TG2944ms 4Mohsen-3cf4cba1d6', 'NF002 新加坡 364ms 0.5M TG4352ms 🇸🇬 新加坡|@ripaojiedian', 'NF003 美国 265ms 0.2M TG3789ms 🇺🇸 美国 | USA #18', 'NF004 巴西 336ms 0.2M TG4065ms 🇧🇷[www.v2nodes.com] ']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 德国 210ms 0.1M TG2456ms 4FreeIran-d6ebfbf860', 'NF002 美国 228ms 0.1M TG4646ms 4Jadi-376d72fdce']
+    proxies: ['NF001 波兰 217ms 0.2M TG2944ms 4Mohsen-3cf4cba1d6', 'NF002 新加坡 364ms 0.5M TG4352ms 🇸🇬 新加坡|@ripaojiedian', 'NF003 美国 265ms 0.2M TG3789ms 🇺🇸 美国 | USA #18', 'NF004 巴西 336ms 0.2M TG4065ms 🇧🇷[www.v2nodes.com] ']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
