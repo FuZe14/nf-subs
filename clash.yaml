@@ -5,22 +5,58 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 波兰 217ms 0.2M TG2944ms 4Mohsen-3cf4cba1d6'
-    server: 2.27.171.13
+  - name: 'NF001 尼日利亚 338ms 0.3M TG2946ms 🇳🇬NG_1|1.9MB/s'
+    server: 31.57.98.9
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: 'NF002 俄罗斯 248ms 0.2M TG6195ms 4Nika-05e65b89b4'
+    server: 45.88.177.132
     port: 443
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: 'a560ae32-a2f9-4bcd-b1fc-e8b145c208fe'
+    uuid: 'e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e'
     tls: true
-    servername: sweetshop.freeprovider.online
+    servername: usa61.tcpnet.fun
     network: ws
     ws-opts:
-      path: /api/track/visits
+      path: /ws
       headers:
-        Host: sweetshop.freeprovider.online
-  - name: 'NF002 新加坡 364ms 0.5M TG4352ms 🇸🇬 新加坡|@ripaojiedian'
-    server: 91.124.168.6
+        Host: usa61.tcpnet.fun
+  - name: 'NF003 德国 268ms 2.6M TG2009ms 🇩🇪DE_3|2.6MB/s'
+    server: 64.204.147.90
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: 'NF004 加拿大 940ms 1.7M TG1751ms 4FreeIran-fccea4e673'
+    server: 66.70.179.198
+    port: 8444
+    udp: true
+    skip-cert-verify: true
+    type: hysteria2
+    password: 'capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl'
+    sni: vpn.local
+    obfs: salamander
+    obfs-password: KCxd7iT2uwrrWvLM
+  - name: 'NF005 UK 270ms 0.5M TG1730ms 4Mohsen-4eb937713b'
+    server: 196.240.7.8
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: 'bc28780a-98a3-409f-9343-70bf2260f31e'
+    tls: true
+    servername: bc28780a.ferrin.uk
+    network: xhttp
+  - name: 'NF006 IT 244ms 0.3M TG3675ms 🇮🇹IT_1|3.3MB/s'
+    server: 202.50.253.69
     port: 11371
     udp: true
     skip-cert-verify: false
@@ -30,15 +66,15 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 'NF003 美国 265ms 0.2M TG3789ms 🇺🇸 美国 | USA #18'
-    server: 188.208.48.9
-    port: 19999
+  - name: NF007 新加坡 188ms 0.1M TG4886ms JP_speednode_0046
+    server: 'sclass-c2.catcat321.com'
+    port: 20003
     udp: true
     skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: 'NF004 巴西 336ms 0.2M TG4065ms 🇧🇷[www.v2nodes.com] '
+    type: trojan
+    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
+    sni: hk.catxstar.com
+  - name: 'NF008 巴西 343ms 0.3M TG5755ms 🇧🇷[www.v2nodes.com] '
     server: 151.244.213.27
     port: 19999
     udp: true
@@ -46,15 +82,60 @@ proxies:
     type: ss
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: 'NF009 德国 211ms 0.6M TG1232ms 🇩🇪DE_11|2.4MB/s'
+    server: 82.153.62.44
+    port: 1270
+    udp: true
+    skip-cert-verify: false
+    type: vmess
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 'NF010 UK 281ms 0.5M TG5110ms 4Jadi-5317a65bd8'
+    server: 196.240.5.35
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: '297df900-66da-4427-8261-3f6cdb524015'
+    tls: true
+    servername: 297df900.ferrin.uk
+    network: xhttp
+  - name: 'NF011 德国 282ms 0.5M TG2830ms 4Sarina-a37dbcde7a'
+    server: 64.204.147.216
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: 'NF012 德国 246ms 0.2M TG2814ms 🇩🇪DE_4|2.3MB/s'
+    server: 82.153.62.145
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: 'NF013 德国 776ms 0.5M TG1502ms 4Kian-30d944dc1f'
+    server: 195.128.101.253
+    port: 2443
+    udp: true
+    skip-cert-verify: false
+    type: hysteria2
+    password: 'b652305a-0c63-4527-8cb3-0ea582076124'
+    sni: ka2.freeguard.org
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 波兰 217ms 0.2M TG2944ms 4Mohsen-3cf4cba1d6', 'NF002 新加坡 364ms 0.5M TG4352ms 🇸🇬 新加坡|@ripaojiedian', 'NF003 美国 265ms 0.2M TG3789ms 🇺🇸 美国 | USA #18', 'NF004 巴西 336ms 0.2M TG4065ms 🇧🇷[www.v2nodes.com] ']
+    proxies: ['NF001 尼日利亚 338ms 0.3M TG2946ms 🇳🇬NG_1|1.9MB/s', 'NF002 俄罗斯 248ms 0.2M TG6195ms 4Nika-05e65b89b4', 'NF003 德国 268ms 2.6M TG2009ms 🇩🇪DE_3|2.6MB/s', 'NF004 加拿大 940ms 1.7M TG1751ms 4FreeIran-fccea4e673', 'NF005 UK 270ms 0.5M TG1730ms 4Mohsen-4eb937713b', 'NF006 IT 244ms 0.3M TG3675ms 🇮🇹IT_1|3.3MB/s', NF007 新加坡 188ms 0.1M TG4886ms JP_speednode_0046, 'NF008 巴西 343ms 0.3M TG5755ms 🇧🇷[www.v2nodes.com] ', 'NF009 德国 211ms 0.6M TG1232ms 🇩🇪DE_11|2.4MB/s', 'NF010 UK 281ms 0.5M TG5110ms 4Jadi-5317a65bd8', 'NF011 德国 282ms 0.5M TG2830ms 4Sarina-a37dbcde7a', 'NF012 德国 246ms 0.2M TG2814ms 🇩🇪DE_4|2.3MB/s', 'NF013 德国 776ms 0.5M TG1502ms 4Kian-30d944dc1f']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 波兰 217ms 0.2M TG2944ms 4Mohsen-3cf4cba1d6', 'NF002 新加坡 364ms 0.5M TG4352ms 🇸🇬 新加坡|@ripaojiedian', 'NF003 美国 265ms 0.2M TG3789ms 🇺🇸 美国 | USA #18', 'NF004 巴西 336ms 0.2M TG4065ms 🇧🇷[www.v2nodes.com] ']
+    proxies: ['NF001 尼日利亚 338ms 0.3M TG2946ms 🇳🇬NG_1|1.9MB/s', 'NF002 俄罗斯 248ms 0.2M TG6195ms 4Nika-05e65b89b4', 'NF003 德国 268ms 2.6M TG2009ms 🇩🇪DE_3|2.6MB/s', 'NF004 加拿大 940ms 1.7M TG1751ms 4FreeIran-fccea4e673', 'NF005 UK 270ms 0.5M TG1730ms 4Mohsen-4eb937713b', 'NF006 IT 244ms 0.3M TG3675ms 🇮🇹IT_1|3.3MB/s', NF007 新加坡 188ms 0.1M TG4886ms JP_speednode_0046, 'NF008 巴西 343ms 0.3M TG5755ms 🇧🇷[www.v2nodes.com] ', 'NF009 德国 211ms 0.6M TG1232ms 🇩🇪DE_11|2.4MB/s', 'NF010 UK 281ms 0.5M TG5110ms 4Jadi-5317a65bd8', 'NF011 德国 282ms 0.5M TG2830ms 4Sarina-a37dbcde7a', 'NF012 德国 246ms 0.2M TG2814ms 🇩🇪DE_4|2.3MB/s', 'NF013 德国 776ms 0.5M TG1502ms 4Kian-30d944dc1f']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
