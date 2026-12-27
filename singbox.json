@@ -19,33 +19,86 @@
         "nf002",
         "nf003",
         "nf004",
+        "nf005",
+        "nf006",
+        "nf007",
+        "nf008",
+        "nf009",
+        "nf010",
+        "nf011",
+        "nf012",
+        "nf013",
         "direct"
       ],
       "default": "nf001"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "nf001",
-      "server": "2.27.171.13",
+      "server": "31.57.98.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "nf002",
+      "server": "45.88.177.132",
       "server_port": 443,
-      "uuid": "a560ae32-a2f9-4bcd-b1fc-e8b145c208fe",
+      "uuid": "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "sweetshop.freeprovider.online"
+        "server_name": "usa61.tcpnet.fun"
       },
       "transport": {
         "type": "ws",
-        "path": "/api/track/visits",
+        "path": "/ws",
         "headers": {
-          "Host": "sweetshop.freeprovider.online"
+          "Host": "usa61.tcpnet.fun"
         }
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "nf003",
+      "server": "64.204.147.90",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "hysteria2",
+      "tag": "nf004",
+      "server": "66.70.179.198",
+      "server_port": 8444,
+      "password": "capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "vpn.local"
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "KCxd7iT2uwrrWvLM"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "nf005",
+      "server": "196.240.7.8",
+      "server_port": 443,
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "bc28780a.ferrin.uk"
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "nf002",
-      "server": "91.124.168.6",
+      "tag": "nf006",
+      "server": "202.50.253.69",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -57,20 +110,78 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "nf007",
+      "server": "sclass-c2.catcat321.com",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "hk.catxstar.com"
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "nf003",
-      "server": "188.208.48.9",
+      "tag": "nf008",
+      "server": "151.244.213.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "nf009",
+      "server": "82.153.62.44",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "nf010",
+      "server": "196.240.5.35",
+      "server_port": 443,
+      "uuid": "297df900-66da-4427-8261-3f6cdb524015",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "297df900.ferrin.uk"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "nf011",
+      "server": "64.204.147.216",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
-      "tag": "nf004",
-      "server": "151.244.213.27",
+      "tag": "nf012",
+      "server": "82.153.62.145",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "hysteria2",
+      "tag": "nf013",
+      "server": "195.128.101.253",
+      "server_port": 2443,
+      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "ka2.freeguard.org"
+      }
     },
     {
       "type": "direct",
