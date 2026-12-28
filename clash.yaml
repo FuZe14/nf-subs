@@ -5,85 +5,28 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 尼日利亚 338ms 0.3M TG2946ms 🇳🇬NG_1|1.9MB/s'
-    server: 31.57.98.9
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: 'NF002 俄罗斯 248ms 0.2M TG6195ms 4Nika-05e65b89b4'
-    server: 45.88.177.132
+  - name: 'NF001 荷兰 211ms 20.5M TG1231ms 4FreeIran-151d03a6d0'
+    server: 37.49.229.220
     port: 443
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: 'e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e'
+    uuid: '42e7accd-8b78-4265-8ad9-79e6f60e9916'
     tls: true
-    servername: usa61.tcpnet.fun
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: usa61.tcpnet.fun
-  - name: 'NF003 德国 268ms 2.6M TG2009ms 🇩🇪DE_3|2.6MB/s'
-    server: 64.204.147.90
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: 'NF004 加拿大 940ms 1.7M TG1751ms 4FreeIran-fccea4e673'
-    server: 66.70.179.198
-    port: 8444
-    udp: true
-    skip-cert-verify: true
-    type: hysteria2
-    password: 'capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl'
-    sni: vpn.local
-    obfs: salamander
-    obfs-password: KCxd7iT2uwrrWvLM
-  - name: 'NF005 UK 270ms 0.5M TG1730ms 4Mohsen-4eb937713b'
-    server: 196.240.7.8
+    servername: 'nl.cdncon-a.app'
+    network: grpc
+  - name: 'NF002 波兰 205ms 9.1M TG1057ms 4Sarina-675d17b07c'
+    server: 31.77.113.31
     port: 443
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: 'bc28780a-98a3-409f-9343-70bf2260f31e'
+    uuid: '42e7accd-8b78-4265-8ad9-79e6f60e9916'
     tls: true
-    servername: bc28780a.ferrin.uk
-    network: xhttp
-  - name: 'NF006 IT 244ms 0.3M TG3675ms 🇮🇹IT_1|3.3MB/s'
-    server: 202.50.253.69
-    port: 11371
-    udp: true
-    skip-cert-verify: false
-    type: vmess
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: NF007 新加坡 188ms 0.1M TG4886ms JP_speednode_0046
-    server: 'sclass-c2.catcat321.com'
-    port: 20003
-    udp: true
-    skip-cert-verify: false
-    type: trojan
-    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
-    sni: hk.catxstar.com
-  - name: 'NF008 巴西 343ms 0.3M TG5755ms 🇧🇷[www.v2nodes.com] '
-    server: 151.244.213.27
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: 'NF009 德国 211ms 0.6M TG1232ms 🇩🇪DE_11|2.4MB/s'
-    server: 82.153.62.44
+    servername: pl2.cdnconnect.org
+    network: grpc
+  - name: 'NF003 德国 217ms 1.0M TG2663ms 🇩🇪 德国 | DEU 8'
+    server: 82.153.62.171
     port: 1270
     udp: true
     skip-cert-verify: false
@@ -93,49 +36,66 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 'NF010 UK 281ms 0.5M TG5110ms 4Jadi-5317a65bd8'
-    server: 196.240.5.35
+  - name: 'NF004 美国 162ms 1.4M TG5474ms US 🇺🇸 | @Raydikalx |'
+    server: 'gdp-permalink-miscellaneous-canal.trycloudflare.com'
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vmess
+    uuid: '2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea'
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: 'gdp-permalink-miscellaneous-canal.trycloudflare.com'
+    network: ws
+    ws-opts:
+      path: '/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm'
+      headers:
+        Host: 'gdp-permalink-miscellaneous-canal.trycloudflare.com'
+  - name: 'NF005 CD 164ms 0.7M TG3592ms 4Sarina-9e62f2866e'
+    server: www.zzh9.cc.cd
     port: 443
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: '297df900-66da-4427-8261-3f6cdb524015'
+    uuid: 'cf2f070b-5bac-4fed-8e93-73b29eae513f'
     tls: true
-    servername: 297df900.ferrin.uk
+    servername: www.zzh9.cc.cd
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: www.zzh9.cc.cd
+  - name: 'NF006 UK 253ms 0.5M TG2340ms Telegram @mtmvpn'
+    server: 196.240.7.9
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: 'bc28780a-98a3-409f-9343-70bf2260f31e'
+    tls: true
+    servername: bc28780a.ferrin.uk
     network: xhttp
-  - name: 'NF011 德国 282ms 0.5M TG2830ms 4Sarina-a37dbcde7a'
-    server: 64.204.147.216
-    port: 19999
+  - name: 'NF007 德国 254ms 0.3M TG2290ms 🇩🇪 德国 | DEU 11'
+    server: 151.242.31.125
+    port: 1270
     udp: true
     skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: 'NF012 德国 246ms 0.2M TG2814ms 🇩🇪DE_4|2.3MB/s'
-    server: 82.153.62.145
-    port: 19999
-    udp: true
-    skip-cert-verify: false
-    type: ss
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  - name: 'NF013 德国 776ms 0.5M TG1502ms 4Kian-30d944dc1f'
-    server: 195.128.101.253
-    port: 2443
-    udp: true
-    skip-cert-verify: false
-    type: hysteria2
-    password: 'b652305a-0c63-4527-8cb3-0ea582076124'
-    sni: ka2.freeguard.org
+    type: vmess
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 尼日利亚 338ms 0.3M TG2946ms 🇳🇬NG_1|1.9MB/s', 'NF002 俄罗斯 248ms 0.2M TG6195ms 4Nika-05e65b89b4', 'NF003 德国 268ms 2.6M TG2009ms 🇩🇪DE_3|2.6MB/s', 'NF004 加拿大 940ms 1.7M TG1751ms 4FreeIran-fccea4e673', 'NF005 UK 270ms 0.5M TG1730ms 4Mohsen-4eb937713b', 'NF006 IT 244ms 0.3M TG3675ms 🇮🇹IT_1|3.3MB/s', NF007 新加坡 188ms 0.1M TG4886ms JP_speednode_0046, 'NF008 巴西 343ms 0.3M TG5755ms 🇧🇷[www.v2nodes.com] ', 'NF009 德国 211ms 0.6M TG1232ms 🇩🇪DE_11|2.4MB/s', 'NF010 UK 281ms 0.5M TG5110ms 4Jadi-5317a65bd8', 'NF011 德国 282ms 0.5M TG2830ms 4Sarina-a37dbcde7a', 'NF012 德国 246ms 0.2M TG2814ms 🇩🇪DE_4|2.3MB/s', 'NF013 德国 776ms 0.5M TG1502ms 4Kian-30d944dc1f']
+    proxies: ['NF001 荷兰 211ms 20.5M TG1231ms 4FreeIran-151d03a6d0', 'NF002 波兰 205ms 9.1M TG1057ms 4Sarina-675d17b07c', 'NF003 德国 217ms 1.0M TG2663ms 🇩🇪 德国 | DEU 8', 'NF004 美国 162ms 1.4M TG5474ms US 🇺🇸 | @Raydikalx |', 'NF005 CD 164ms 0.7M TG3592ms 4Sarina-9e62f2866e', 'NF006 UK 253ms 0.5M TG2340ms Telegram @mtmvpn', 'NF007 德国 254ms 0.3M TG2290ms 🇩🇪 德国 | DEU 11']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 尼日利亚 338ms 0.3M TG2946ms 🇳🇬NG_1|1.9MB/s', 'NF002 俄罗斯 248ms 0.2M TG6195ms 4Nika-05e65b89b4', 'NF003 德国 268ms 2.6M TG2009ms 🇩🇪DE_3|2.6MB/s', 'NF004 加拿大 940ms 1.7M TG1751ms 4FreeIran-fccea4e673', 'NF005 UK 270ms 0.5M TG1730ms 4Mohsen-4eb937713b', 'NF006 IT 244ms 0.3M TG3675ms 🇮🇹IT_1|3.3MB/s', NF007 新加坡 188ms 0.1M TG4886ms JP_speednode_0046, 'NF008 巴西 343ms 0.3M TG5755ms 🇧🇷[www.v2nodes.com] ', 'NF009 德国 211ms 0.6M TG1232ms 🇩🇪DE_11|2.4MB/s', 'NF010 UK 281ms 0.5M TG5110ms 4Jadi-5317a65bd8', 'NF011 德国 282ms 0.5M TG2830ms 4Sarina-a37dbcde7a', 'NF012 德国 246ms 0.2M TG2814ms 🇩🇪DE_4|2.3MB/s', 'NF013 德国 776ms 0.5M TG1502ms 4Kian-30d944dc1f']
+    proxies: ['NF001 荷兰 211ms 20.5M TG1231ms 4FreeIran-151d03a6d0', 'NF002 波兰 205ms 9.1M TG1057ms 4Sarina-675d17b07c', 'NF003 德国 217ms 1.0M TG2663ms 🇩🇪 德国 | DEU 8', 'NF004 美国 162ms 1.4M TG5474ms US 🇺🇸 | @Raydikalx |', 'NF005 CD 164ms 0.7M TG3592ms 4Sarina-9e62f2866e', 'NF006 UK 253ms 0.5M TG2340ms Telegram @mtmvpn', 'NF007 德国 254ms 0.3M TG2290ms 🇩🇪 德国 | DEU 11']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
