@@ -5,19 +5,9 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 UK 242ms 0.8M TG6054ms 🆔configx2ray 🔒 VL-XH'
-    server: 196.240.4.34
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: 'bc28780a-98a3-409f-9343-70bf2260f31e'
-    tls: true
-    servername: bc28780a.ferrin.uk
-    network: xhttp
-  - name: 'NF002 ES 223ms 0.2M TG2465ms 4Mohsen-d8d6a04bbd'
-    server: 151.247.78.6
-    port: 11371
+  - name: 'NF001 IT 211ms 0.7M TG2603ms IT 🇮🇹 | @Raydikalx |'
+    server: 185.164.175.44
+    port: 1270
     udp: true
     skip-cert-verify: false
     type: vmess
@@ -26,29 +16,15 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 'NF003 美国 211ms 0.1M TG5717ms 4Nika-99b79f074f'
-    server: tool.toolfable.com
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '9015df98-bede-40a9-a3ea-bd7b9973b48d'
-    tls: true
-    servername: tool.toolfable.com
-    network: ws
-    ws-opts:
-      path: /70079ed6b1a3
-      headers:
-        Host: tool.toolfable.com
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 UK 242ms 0.8M TG6054ms 🆔configx2ray 🔒 VL-XH', 'NF002 ES 223ms 0.2M TG2465ms 4Mohsen-d8d6a04bbd', 'NF003 美国 211ms 0.1M TG5717ms 4Nika-99b79f074f']
+    proxies: ['NF001 IT 211ms 0.7M TG2603ms IT 🇮🇹 | @Raydikalx |']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 UK 242ms 0.8M TG6054ms 🆔configx2ray 🔒 VL-XH', 'NF002 ES 223ms 0.2M TG2465ms 4Mohsen-d8d6a04bbd', 'NF003 美国 211ms 0.1M TG5717ms 4Nika-99b79f074f']
+    proxies: ['NF001 IT 211ms 0.7M TG2603ms IT 🇮🇹 | @Raydikalx |']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
