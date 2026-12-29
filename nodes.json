@@ -1,80 +1,44 @@
 {
-  "generated_at": "20261229-141620",
-  "best": 3,
-  "all": 11,
+  "generated_at": "20261229-203432",
+  "best": 1,
+  "all": 12,
   "fast": 0,
   "web": 2,
   "tg": 1,
-  "now": 11,
-  "clean": 1,
+  "now": 12,
+  "clean": 0,
   "video": 0,
-  "lines": 3,
+  "lines": 1,
   "meta": {
     "tested": 1792,
-    "servable": 11
+    "servable": 12
   },
   "purity": {
-    "proxy": 9,
-    "unknown": 3,
-    "dc": 6,
-    "clean": 2
+    "unknown": 2,
+    "proxy": 3,
+    "dc": 1,
+    "clean": 3
   },
   "countries": [
-    "ES",
-    "UK",
-    "US"
+    "IT"
   ],
   "nodes": [
     {
-      "display_name": "NF001 UK 242ms 0.8M TG6054ms 🆔configx2ray 🔒 VL-XH",
-      "proto": "vless",
-      "host": "196.240.4.34",
-      "tg_ok": true,
-      "tg_ms": 6054.9,
-      "port": "443",
-      "tcp_ms": 242.59470000015426,
-      "real_ms": 2416.0,
-      "country": "UK",
-      "country_name": "UK",
-      "speed_mbps": 0.76,
-      "score": 14.18,
-      "purity": "unknown",
-      "egress_ip": null,
-      "egress_cc": null
-    },
-    {
-      "display_name": "NF002 ES 223ms 0.2M TG2465ms 4Mohsen-d8d6a04bbd",
+      "display_name": "NF001 IT 211ms 0.7M TG2603ms IT 🇮🇹 | @Raydikalx |",
       "proto": "vmess",
-      "host": "151.247.78.6",
+      "host": "185.164.175.44",
       "tg_ok": true,
-      "tg_ms": 2465.6,
-      "port": 11371,
-      "tcp_ms": 223.7859999995635,
-      "real_ms": 902.8,
-      "country": "ES",
-      "country_name": "ES",
-      "speed_mbps": 0.17,
-      "score": 11.39,
-      "purity": "clean",
-      "egress_ip": "193.178.31.9",
-      "egress_cc": "ES"
-    },
-    {
-      "display_name": "NF003 美国 211ms 0.1M TG5717ms 4Nika-99b79f074f",
-      "proto": "vless",
-      "host": "tool.toolfable.com",
-      "tg_ok": true,
-      "tg_ms": 5717.8,
-      "port": "443",
-      "tcp_ms": 211.41760000045906,
-      "real_ms": 2660.4,
-      "country": "US",
-      "country_name": "美国",
-      "speed_mbps": 0.13,
-      "score": 10.35,
-      "purity": null,
-      "egress_ip": null,
-      "egress_cc": null
+      "tg_ms": 2603.0,
+      "port": "1270",
+      "tcp_ms": 211.96380000037607,
+      "real_ms": 799.6,
+      "country": "IT",
+      "country_name": "IT",
+      "speed_mbps": 0.67,
+      "score": 15.06,
+      "purity": "proxy",
+      "egress_ip": "185.162.117.4",
+      "egress_cc": "IT"
     }
   ]
 }
