@@ -18,10 +18,6 @@
         "nf001",
         "nf002",
         "nf003",
-        "nf004",
-        "nf005",
-        "nf006",
-        "nf007",
         "direct"
       ],
       "default": "nf001"
@@ -29,93 +25,7 @@
     {
       "type": "vless",
       "tag": "nf001",
-      "server": "37.49.229.220",
-      "server_port": 443,
-      "uuid": "42e7accd-8b78-4265-8ad9-79e6f60e9916",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "nl.cdncon-a.app"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "/grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf002",
-      "server": "31.77.113.31",
-      "server_port": 443,
-      "uuid": "42e7accd-8b78-4265-8ad9-79e6f60e9916",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "pl2.cdnconnect.org"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "/grpc"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "nf003",
-      "server": "82.153.62.171",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "nf004",
-      "server": "gdp-permalink-miscellaneous-canal.trycloudflare.com",
-      "server_port": 443,
-      "uuid": "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "gdp-permalink-miscellaneous-canal.trycloudflare.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm",
-        "headers": {
-          "Host": "gdp-permalink-miscellaneous-canal.trycloudflare.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf005",
-      "server": "www.zzh9.cc.cd",
-      "server_port": 443,
-      "uuid": "cf2f070b-5bac-4fed-8e93-73b29eae513f",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "www.zzh9.cc.cd"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "www.zzh9.cc.cd"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf006",
-      "server": "196.240.7.9",
+      "server": "196.240.4.34",
       "server_port": 443,
       "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
       "tls": {
@@ -126,9 +36,9 @@
     },
     {
       "type": "vmess",
-      "tag": "nf007",
-      "server": "151.242.31.125",
-      "server_port": 1270,
+      "tag": "nf002",
+      "server": "151.247.78.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
@@ -136,6 +46,25 @@
         "enabled": true,
         "insecure": false,
         "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "nf003",
+      "server": "tool.toolfable.com",
+      "server_port": 443,
+      "uuid": "9015df98-bede-40a9-a3ea-bd7b9973b48d",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "tool.toolfable.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/70079ed6b1a3",
+        "headers": {
+          "Host": "tool.toolfable.com"
+        }
       }
     },
     {
