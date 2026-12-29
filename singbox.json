@@ -16,29 +16,15 @@
       "tag": "PROXY",
       "outbounds": [
         "nf001",
-        "nf002",
-        "nf003",
         "direct"
       ],
       "default": "nf001"
     },
     {
-      "type": "vless",
-      "tag": "nf001",
-      "server": "196.240.4.34",
-      "server_port": 443,
-      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "bc28780a.ferrin.uk"
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "nf002",
-      "server": "151.247.78.6",
-      "server_port": 11371,
+      "tag": "nf001",
+      "server": "185.164.175.44",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
@@ -46,25 +32,6 @@
         "enabled": true,
         "insecure": false,
         "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "nf003",
-      "server": "tool.toolfable.com",
-      "server_port": 443,
-      "uuid": "9015df98-bede-40a9-a3ea-bd7b9973b48d",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "tool.toolfable.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/70079ed6b1a3",
-        "headers": {
-          "Host": "tool.toolfable.com"
-        }
       }
     },
     {
