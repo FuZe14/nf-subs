@@ -5,8 +5,8 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 IT 211ms 0.7M TG2603ms IT 🇮🇹 | @Raydikalx |'
-    server: 185.164.175.44
+  - name: 'NF001 IT 218ms 0.8M TG2665ms 🇮🇹 意大利 | ITA 8'
+    server: 185.164.175.80
     port: 1270
     udp: true
     skip-cert-verify: false
@@ -16,15 +16,53 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
+  - name: 'NF002 德国 260ms 0.2M TG2241ms 🇩🇪 德国 | DEU 7'
+    server: 151.242.31.35
+    port: 1270
+    udp: true
+    skip-cert-verify: false
+    type: vmess
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 'NF003 IT 264ms 4.0M TG4142ms 🇮🇹 意大利 | ITA #3'
+    server: 202.50.253.83
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  - name: 'NF004 德国 251ms 0.7M TG6854ms 🇩🇪 德国 | DEU 11'
+    server: 64.204.147.62
+    port: 1270
+    udp: true
+    skip-cert-verify: false
+    type: vmess
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 'NF005 IT 268ms 1.2M TG2610ms 🇮🇹 意大利 | ITA #5'
+    server: 202.50.253.74
+    port: 19999
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 IT 211ms 0.7M TG2603ms IT 🇮🇹 | @Raydikalx |']
+    proxies: ['NF001 IT 218ms 0.8M TG2665ms 🇮🇹 意大利 | ITA 8', 'NF002 德国 260ms 0.2M TG2241ms 🇩🇪 德国 | DEU 7', 'NF003 IT 264ms 4.0M TG4142ms 🇮🇹 意大利 | ITA #3', 'NF004 德国 251ms 0.7M TG6854ms 🇩🇪 德国 | DEU 11', 'NF005 IT 268ms 1.2M TG2610ms 🇮🇹 意大利 | ITA #5']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 IT 211ms 0.7M TG2603ms IT 🇮🇹 | @Raydikalx |']
+    proxies: ['NF001 IT 218ms 0.8M TG2665ms 🇮🇹 意大利 | ITA 8', 'NF002 德国 260ms 0.2M TG2241ms 🇩🇪 德国 | DEU 7', 'NF003 IT 264ms 4.0M TG4142ms 🇮🇹 意大利 | ITA #3', 'NF004 德国 251ms 0.7M TG6854ms 🇩🇪 德国 | DEU 11', 'NF005 IT 268ms 1.2M TG2610ms 🇮🇹 意大利 | ITA #5']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
