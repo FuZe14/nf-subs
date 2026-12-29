@@ -5,69 +5,8 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 荷兰 211ms 20.5M TG1231ms 4FreeIran-151d03a6d0'
-    server: 37.49.229.220
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '42e7accd-8b78-4265-8ad9-79e6f60e9916'
-    tls: true
-    servername: 'nl.cdncon-a.app'
-    network: grpc
-  - name: 'NF002 波兰 205ms 9.1M TG1057ms 4Sarina-675d17b07c'
-    server: 31.77.113.31
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: '42e7accd-8b78-4265-8ad9-79e6f60e9916'
-    tls: true
-    servername: pl2.cdnconnect.org
-    network: grpc
-  - name: 'NF003 德国 217ms 1.0M TG2663ms 🇩🇪 德国 | DEU 8'
-    server: 82.153.62.171
-    port: 1270
-    udp: true
-    skip-cert-verify: false
-    type: vmess
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: 'NF004 美国 162ms 1.4M TG5474ms US 🇺🇸 | @Raydikalx |'
-    server: 'gdp-permalink-miscellaneous-canal.trycloudflare.com'
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vmess
-    uuid: '2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea'
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: 'gdp-permalink-miscellaneous-canal.trycloudflare.com'
-    network: ws
-    ws-opts:
-      path: '/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm'
-      headers:
-        Host: 'gdp-permalink-miscellaneous-canal.trycloudflare.com'
-  - name: 'NF005 CD 164ms 0.7M TG3592ms 4Sarina-9e62f2866e'
-    server: www.zzh9.cc.cd
-    port: 443
-    udp: true
-    skip-cert-verify: false
-    type: vless
-    uuid: 'cf2f070b-5bac-4fed-8e93-73b29eae513f'
-    tls: true
-    servername: www.zzh9.cc.cd
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: www.zzh9.cc.cd
-  - name: 'NF006 UK 253ms 0.5M TG2340ms Telegram @mtmvpn'
-    server: 196.240.7.9
+  - name: 'NF001 UK 242ms 0.8M TG6054ms 🆔configx2ray 🔒 VL-XH'
+    server: 196.240.4.34
     port: 443
     udp: true
     skip-cert-verify: false
@@ -76,9 +15,9 @@ proxies:
     tls: true
     servername: bc28780a.ferrin.uk
     network: xhttp
-  - name: 'NF007 德国 254ms 0.3M TG2290ms 🇩🇪 德国 | DEU 11'
-    server: 151.242.31.125
-    port: 1270
+  - name: 'NF002 ES 223ms 0.2M TG2465ms 4Mohsen-d8d6a04bbd'
+    server: 151.247.78.6
+    port: 11371
     udp: true
     skip-cert-verify: false
     type: vmess
@@ -87,15 +26,29 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
+  - name: 'NF003 美国 211ms 0.1M TG5717ms 4Nika-99b79f074f'
+    server: tool.toolfable.com
+    port: 443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: '9015df98-bede-40a9-a3ea-bd7b9973b48d'
+    tls: true
+    servername: tool.toolfable.com
+    network: ws
+    ws-opts:
+      path: /70079ed6b1a3
+      headers:
+        Host: tool.toolfable.com
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 荷兰 211ms 20.5M TG1231ms 4FreeIran-151d03a6d0', 'NF002 波兰 205ms 9.1M TG1057ms 4Sarina-675d17b07c', 'NF003 德国 217ms 1.0M TG2663ms 🇩🇪 德国 | DEU 8', 'NF004 美国 162ms 1.4M TG5474ms US 🇺🇸 | @Raydikalx |', 'NF005 CD 164ms 0.7M TG3592ms 4Sarina-9e62f2866e', 'NF006 UK 253ms 0.5M TG2340ms Telegram @mtmvpn', 'NF007 德国 254ms 0.3M TG2290ms 🇩🇪 德国 | DEU 11']
+    proxies: ['NF001 UK 242ms 0.8M TG6054ms 🆔configx2ray 🔒 VL-XH', 'NF002 ES 223ms 0.2M TG2465ms 4Mohsen-d8d6a04bbd', 'NF003 美国 211ms 0.1M TG5717ms 4Nika-99b79f074f']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 荷兰 211ms 20.5M TG1231ms 4FreeIran-151d03a6d0', 'NF002 波兰 205ms 9.1M TG1057ms 4Sarina-675d17b07c', 'NF003 德国 217ms 1.0M TG2663ms 🇩🇪 德国 | DEU 8', 'NF004 美国 162ms 1.4M TG5474ms US 🇺🇸 | @Raydikalx |', 'NF005 CD 164ms 0.7M TG3592ms 4Sarina-9e62f2866e', 'NF006 UK 253ms 0.5M TG2340ms Telegram @mtmvpn', 'NF007 德国 254ms 0.3M TG2290ms 🇩🇪 德国 | DEU 11']
+    proxies: ['NF001 UK 242ms 0.8M TG6054ms 🆔configx2ray 🔒 VL-XH', 'NF002 ES 223ms 0.2M TG2465ms 4Mohsen-d8d6a04bbd', 'NF003 美国 211ms 0.1M TG5717ms 4Nika-99b79f074f']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
