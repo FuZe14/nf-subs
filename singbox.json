@@ -21,12 +21,18 @@
       "default": "nf001"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "nf001",
-      "server": "a-3f5364904830.cuivert.ir",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo"
+      "server": "173.232.201.35",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      }
     },
     {
       "type": "direct",
