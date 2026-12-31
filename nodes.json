@@ -1,44 +1,44 @@
 {
-  "generated_at": "20261230-184436",
+  "generated_at": "20261231-142040",
   "best": 1,
-  "all": 12,
-  "fast": 4,
+  "all": 15,
+  "fast": 2,
   "web": 5,
   "tg": 1,
-  "now": 12,
+  "now": 15,
   "clean": 3,
   "video": 0,
   "lines": 1,
   "meta": {
-    "tested": 1808,
-    "servable": 12
+    "tested": 1786,
+    "servable": 15
   },
   "purity": {
-    "proxy": 6,
+    "proxy": 5,
     "clean": 5,
-    "unknown": 2,
-    "dc": 9
+    "dc": 6,
+    "unknown": 2
   },
   "countries": [
-    "NL"
+    "US"
   ],
   "nodes": [
     {
-      "display_name": "NF001 荷兰 214ms 0.2M TG1752ms 🇳🇱NL_3|2.8MB/s",
-      "proto": "ss",
-      "host": "a-3f5364904830.cuivert.ir",
+      "display_name": "NF001 美国 173ms 0.5M TG2664ms 4Nika-a160ea53ef",
+      "proto": "vmess",
+      "host": "173.232.201.35",
       "tg_ok": true,
-      "tg_ms": 1752.6,
-      "port": "443",
-      "tcp_ms": 214.84870000131195,
-      "real_ms": 573.3,
-      "country": "NL",
-      "country_name": "荷兰",
-      "speed_mbps": 0.17,
-      "score": 12.13,
-      "purity": null,
-      "egress_ip": null,
-      "egress_cc": null
+      "tg_ms": 2664.2,
+      "port": 1270,
+      "tcp_ms": 173.82499999985157,
+      "real_ms": 651.6,
+      "country": "US",
+      "country_name": "美国",
+      "speed_mbps": 0.49,
+      "score": 31.34,
+      "purity": "dc",
+      "egress_ip": "173.232.201.164",
+      "egress_cc": "US"
     }
   ]
 }
