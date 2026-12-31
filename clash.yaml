@@ -5,23 +5,26 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 荷兰 214ms 0.2M TG1752ms 🇳🇱NL_3|2.8MB/s'
-    server: 'a-3f5364904830.cuivert.ir'
-    port: 443
+  - name: 'NF001 美国 173ms 0.5M TG2664ms 4Nika-a160ea53ef'
+    server: 173.232.201.35
+    port: 1270
     udp: true
     skip-cert-verify: false
-    type: ss
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo'
+    type: vmess
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 荷兰 214ms 0.2M TG1752ms 🇳🇱NL_3|2.8MB/s']
+    proxies: ['NF001 美国 173ms 0.5M TG2664ms 4Nika-a160ea53ef']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 荷兰 214ms 0.2M TG1752ms 🇳🇱NL_3|2.8MB/s']
+    proxies: ['NF001 美国 173ms 0.5M TG2664ms 4Nika-a160ea53ef']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
