@@ -16,6 +16,9 @@
       "tag": "PROXY",
       "outbounds": [
         "nf001",
+        "nf002",
+        "nf003",
+        "nf004",
         "direct"
       ],
       "default": "nf001"
@@ -23,8 +26,49 @@
     {
       "type": "vmess",
       "tag": "nf001",
-      "server": "173.232.201.35",
-      "server_port": 1270,
+      "server": "82.23.165.33",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "nf002",
+      "server": "ca-mn-002.superfast-vpn.com",
+      "server_port": 31358,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8="
+    },
+    {
+      "type": "vless",
+      "tag": "nf003",
+      "server": "sub2.veylr.org",
+      "server_port": 8443,
+      "uuid": "dac794b9-5b6a-4015-9efc-df2f1b3a82f8",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "sub2.veylr.org"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/updates?ed=2560fp=chrome",
+        "headers": {
+          "Host": "veylr.org"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "nf004",
+      "server": "95.155.131.132",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
