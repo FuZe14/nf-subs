@@ -5,9 +5,42 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 美国 173ms 0.5M TG2664ms 4Nika-a160ea53ef'
-    server: 173.232.201.35
-    port: 1270
+  - name: 'NF001 荷兰 220ms 0.6M TG3326ms 4Mohsen-6d6527e988'
+    server: 82.23.165.33
+    port: 11371
+    udp: true
+    skip-cert-verify: false
+    type: vmess
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 'NF002 加拿大 230ms 0.3M TG2476ms 4Kian-b453b27c7a'
+    server: 'ca-mn-002.superfast-vpn.com'
+    port: 31358
+    udp: true
+    skip-cert-verify: false
+    type: ss
+    cipher: '2022-blake3-aes-256-gcm'
+    password: 'Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8='
+  - name: 'NF003 德国 271ms 0.2M TG3369ms 🇩🇪DE_5|1.2MB/s'
+    server: sub2.veylr.org
+    port: 8443
+    udp: true
+    skip-cert-verify: false
+    type: vless
+    uuid: 'dac794b9-5b6a-4015-9efc-df2f1b3a82f8'
+    tls: true
+    servername: sub2.veylr.org
+    network: ws
+    ws-opts:
+      path: '/api/v2/updates?ed=2560fp=chrome'
+      headers:
+        Host: veylr.org
+  - name: 'NF004 荷兰 262ms 0.5M TG3493ms 🇳🇱NL_5|1.2MB/s'
+    server: 95.155.131.132
+    port: 11371
     udp: true
     skip-cert-verify: false
     type: vmess
@@ -19,12 +52,12 @@ proxies:
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 美国 173ms 0.5M TG2664ms 4Nika-a160ea53ef']
+    proxies: ['NF001 荷兰 220ms 0.6M TG3326ms 4Mohsen-6d6527e988', 'NF002 加拿大 230ms 0.3M TG2476ms 4Kian-b453b27c7a', 'NF003 德国 271ms 0.2M TG3369ms 🇩🇪DE_5|1.2MB/s', 'NF004 荷兰 262ms 0.5M TG3493ms 🇳🇱NL_5|1.2MB/s']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 美国 173ms 0.5M TG2664ms 4Nika-a160ea53ef']
+    proxies: ['NF001 荷兰 220ms 0.6M TG3326ms 4Mohsen-6d6527e988', 'NF002 加拿大 230ms 0.3M TG2476ms 4Kian-b453b27c7a', 'NF003 德国 271ms 0.2M TG3369ms 🇩🇪DE_5|1.2MB/s', 'NF004 荷兰 262ms 0.5M TG3493ms 🇳🇱NL_5|1.2MB/s']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
