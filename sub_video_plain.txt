@@ -1,0 +1,1 @@
+vless://ad2a3c5f-689a-437a-beae-768e96757c3f@153.70.230.18:443?encryption=none&type=tcp&security=tls&sni=media11139cff.juivert.ir&fp=firefox#VIDEO01%20%E8%8D%B7%E5%85%B0%200.0M
