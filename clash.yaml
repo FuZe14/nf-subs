@@ -5,42 +5,31 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: 'NF001 荷兰 220ms 0.6M TG3326ms 4Mohsen-6d6527e988'
-    server: 82.23.165.33
-    port: 11371
-    udp: true
-    skip-cert-verify: false
-    type: vmess
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: 'NF002 加拿大 230ms 0.3M TG2476ms 4Kian-b453b27c7a'
-    server: 'ca-mn-002.superfast-vpn.com'
-    port: 31358
+  - name: 'NF001 美国 193ms 0.3M TG2940ms 4Sarina-a419a2c216'
+    server: 186.244.210.86
+    port: 443
     udp: true
     skip-cert-verify: false
     type: ss
-    cipher: '2022-blake3-aes-256-gcm'
-    password: 'Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8='
-  - name: 'NF003 德国 271ms 0.2M TG3369ms 🇩🇪DE_5|1.2MB/s'
-    server: sub2.veylr.org
-    port: 8443
+    cipher: 'chacha20-ietf-poly1305'
+    password: '4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc'
+  - name: 'NF002 EE 234ms 1.4M TG3528ms 4Nika-dfa8941d0b'
+    server: 141.0.187.228
+    port: 2083
     udp: true
     skip-cert-verify: false
     type: vless
-    uuid: 'dac794b9-5b6a-4015-9efc-df2f1b3a82f8'
+    uuid: '71b9b927-f2bd-4443-bd61-85518410be69'
     tls: true
-    servername: sub2.veylr.org
+    servername: speedtestmark.com
     network: ws
     ws-opts:
-      path: '/api/v2/updates?ed=2560fp=chrome'
+      path: '/vless-ws'
       headers:
-        Host: veylr.org
-  - name: 'NF004 荷兰 262ms 0.5M TG3493ms 🇳🇱NL_5|1.2MB/s'
-    server: 95.155.131.132
-    port: 11371
+        Host: speedtestmark.com
+  - name: 'NF003 PT 251ms 0.6M TG3953ms 🇵🇹PT_1|1.5MB/s'
+    server: 185.222.203.17
+    port: 1270
     udp: true
     skip-cert-verify: false
     type: vmess
@@ -52,12 +41,12 @@ proxies:
 proxy-groups:
   - name: PROXY
     type: select
-    proxies: ['NF001 荷兰 220ms 0.6M TG3326ms 4Mohsen-6d6527e988', 'NF002 加拿大 230ms 0.3M TG2476ms 4Kian-b453b27c7a', 'NF003 德国 271ms 0.2M TG3369ms 🇩🇪DE_5|1.2MB/s', 'NF004 荷兰 262ms 0.5M TG3493ms 🇳🇱NL_5|1.2MB/s']
+    proxies: ['NF001 美国 193ms 0.3M TG2940ms 4Sarina-a419a2c216', 'NF002 EE 234ms 1.4M TG3528ms 4Nika-dfa8941d0b', 'NF003 PT 251ms 0.6M TG3953ms 🇵🇹PT_1|1.5MB/s']
   - name: AUTO
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ['NF001 荷兰 220ms 0.6M TG3326ms 4Mohsen-6d6527e988', 'NF002 加拿大 230ms 0.3M TG2476ms 4Kian-b453b27c7a', 'NF003 德国 271ms 0.2M TG3369ms 🇩🇪DE_5|1.2MB/s', 'NF004 荷兰 262ms 0.5M TG3493ms 🇳🇱NL_5|1.2MB/s']
+    proxies: ['NF001 美国 193ms 0.3M TG2940ms 4Sarina-a419a2c216', 'NF002 EE 234ms 1.4M TG3528ms 4Nika-dfa8941d0b', 'NF003 PT 251ms 0.6M TG3953ms 🇵🇹PT_1|1.5MB/s']
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,PROXY
